@@ -2,8 +2,9 @@ import { novoCanvas } from './filtros.js';
 import { $, recado, salvar, pedirFoto, reduzir, opaca } from './util.js';
 
 const LADO_MASCARA = 1200;
-const PARTES = [['motor.wasm', 14848852], ['modelo-0.bin', 22100000], ['modelo-1.bin', 22073029]]; // tamanhos em bytes
+const PARTES = [['motor-01.bin', 5000000], ['motor-02.bin', 5000000], ['motor-03.bin', 4848852], ['modelo-01.bin', 5000000], ['modelo-02.bin', 5000000], ['modelo-03.bin', 5000000], ['modelo-04.bin', 5000000], ['modelo-05.bin', 5000000], ['modelo-06.bin', 5000000], ['modelo-07.bin', 5000000], ['modelo-08.bin', 5000000], ['modelo-09.bin', 4173029]]; // [arquivo, tamanho em bytes]
 const TOTAL = PARTES.reduce((s, p) => s + p[1], 0), GUARDADO = 'recorte-v1';
+function juntar(lista, inicio) { const p = lista.filter((_, i) => PARTES[i][0].startsWith(inicio)), t = new Uint8Array(p.reduce((s, q) => s + q.length, 0)); let n = 0; for (const q of p) { t.set(q, n); n += q.length; } return t; }
 async function baixar([nome, soma], feito, avisar) {
   const url = 'vendor/' + nome;
   let guarda = null, r = null;
@@ -65,7 +66,8 @@ export async function recortar(img, nome = 'foto') {
   let arquivos;
   if (!entregue) try {
     const feito = { n: 0 };
-    arquivos = await Promise.all(PARTES.map(q => baixar(q, feito, n => { if (minha === vez) progresso('Baixando a ferramenta de recorte (60 MB, só na primeira vez)', n); })));
+    const lista = await Promise.all(PARTES.map(q => baixar(q, feito, n => { if (minha === vez) progresso('Baixando a ferramenta de recorte (60 MB, só na primeira vez)', n); })));
+    arquivos = [juntar(lista, 'motor'), juntar(lista, 'modelo'), new Uint8Array(0)];
   } catch (x) { console.error(x); return falhou(); }
   if (minha !== vez) return;
   entregue = true;
