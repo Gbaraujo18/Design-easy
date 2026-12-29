@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<title>Molde</title>
+<meta name="claude:search" content="Editor de peças para quem não é designer: a pessoa escolhe um modelo, escreve o título, troca a foto, aplica filtro e textura e baixa a imagem. Também cria modelos editáveis a partir de uma imagem de referência e de um tema escrito, como um cardápio de Halloween, e tira o fundo de fotos em PNG. Visual de tapete de corte verde com botões amarelos. Parecido com um Canva simplificado.">
+<meta name="description" content="Escolha um modelo, escreva o título, troque a foto e baixe a peça pronta.">
+<meta name="theme-color" content="#1c6351">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<script>try{document.documentElement.dataset.tema=localStorage.getItem('tema')||'azul'}catch{document.documentElement.dataset.tema='azul'}</script>
+<link rel="stylesheet" href="css/fontes.css">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header class="topo">
+  <h1 class="marca"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#ffc629" d="M3 3h26v26H16A13 13 0 0 0 3 16z"/><path fill="#fff" d="M3 20a9 9 0 0 1 9 9H3z"/></svg><span id="nome">Molde</span></h1>
+  <div class="modos" role="tablist" aria-label="O que você quer fazer">
+    <button role="tab" id="aba-criar" aria-controls="criar" aria-selected="true">Criar peça</button>
+    <button role="tab" id="aba-recortar" aria-controls="recortar" aria-selected="false">Tirar fundo</button>
+  </div>
+  <button class="botao-tema" id="tema" aria-haspopup="dialog" aria-label="Escolher tema"><i></i><b>Tema</b></button>
+  <button class="principal" id="baixar" aria-haspopup="dialog">Baixar</button>
+</header>
+
+<main id="criar" class="criar" role="tabpanel" aria-labelledby="aba-criar" data-aba="modelo">
+  <section class="painel modelos" data-painel="modelo" aria-label="Modelos">
+    <h2>Modelo</h2>
+    <button class="botao forte" id="novo-modelo" hidden>Criar com uma referência</button>
+    <div class="categorias" id="categorias" role="group" aria-label="Categorias"></div>
+    <div id="modelos"></div>
+  </section>
+
+  <section class="tapete" id="tapete" aria-label="Sua peça">
+    <div class="formatos" id="formatos" role="group" aria-label="Formato"></div>
+    <div class="area"><canvas id="peca" tabindex="0" role="img"></canvas><div class="selecao" id="selecao" hidden><i id="alca"></i></div></div>
+    <div class="progresso" id="criando" role="status" hidden><p id="criando-texto"></p><div class="barra pensando"><i></i></div><button class="botao" id="parar">Parar</button></div>
+    <p class="dica" id="dica">Arraste a foto para enquadrar</p>
+  </section>
+
+  <div class="controles">
+    <section class="painel" data-painel="titulo" aria-label="Título" id="so-titulo">
+      <h2><label for="titulo">Título</label></h2>
+      <textarea id="titulo" rows="3" maxlength="240" placeholder="Escreva seu título"></textarea>
+      <p class="aviso" id="aviso-titulo" role="status" hidden>O título ficou longo demais para este modelo. Tire algumas palavras.</p>
+    </section>
+    <section class="painel" data-painel="titulo" aria-label="Textos e desenhos" id="elementos" hidden>
+      <div class="cabeca"><h2>Editar</h2><button class="botao mini" id="voltar-edicao" disabled>Desfazer</button></div>
+      <div id="lista-elementos" class="elementos"></div>
+      <div id="elemento" hidden></div>
+    </section>
+    <section class="painel" data-painel="cores" aria-label="Cores" id="paleta" hidden>
+      <h2>Cores</h2>
+      <div class="paleta" id="paleta-cores"></div>
+    </section>
+    <section class="painel" data-painel="cores" aria-label="Pedir mudança" id="pedir" hidden>
+      <h2><label for="pedido-mudanca">Pedir uma mudança ao Claude</label></h2>
+      <textarea id="pedido-mudanca" rows="2" maxlength="600" placeholder="Troque as abóboras por morcegos e deixe o fundo roxo"></textarea>
+      <button class="botao" id="mudar">Aplicar mudança</button>
+    </section>
+    <section class="painel" data-painel="foto" aria-label="Foto">
+      <h2>Foto</h2>
+      <div class="aviso" id="aviso-recorte" hidden>Este modelo põe a foto na frente do título. Tire o fundo da sua foto para ver o efeito.</div>
+      <div class="linha"><button class="botao forte" id="trocar">Escolher foto</button><button class="botao" id="tirar">Tirar o fundo</button></div>
+      <label class="regua"><span>Zoom</span><input type="range" id="zoom" min="1" max="3" step="0.01" value="1"></label>
+      <div class="fotos" id="fotos" role="group" aria-label="Fotos de exemplo"></div>
+    </section>
+    <section class="painel" data-painel="filtro" aria-label="Filtro">
+      <h2>Filtro</h2>
+      <div class="grade" id="filtros" role="group" aria-label="Filtros"></div>
+      <label class="regua"><span>Força</span><input type="range" id="forca-filtro" min="0" max="1" step="0.01" value="1" disabled></label>
+    </section>
+    <section class="painel" data-painel="textura" aria-label="Textura">
+      <h2>Textura</h2>
+      <div class="grade" id="texturas" role="group" aria-label="Texturas"></div>
+      <label class="regua"><span>Força</span><input type="range" id="forca-textura" min="0" max="1" step="0.01" value="0.6" disabled></label>
+    </section>
+    <section class="painel" data-painel="cores" aria-label="Este modelo" id="este-modelo" hidden>
+      <h2>Este modelo</h2>
+      <div class="linha"><button class="botao" id="exportar">Baixar modelo</button><button class="botao" id="apagar-modelo">Apagar modelo</button></div>
+      <p class="ajuda">Baixe o modelo para publicar na versão do GitHub.</p>
+    </section>
+  </div>
+
+  <nav class="abas" aria-label="Ferramentas">
+    <button data-ir="modelo" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M4 4h7v16H4zM14 4h6v7h-6zM14 14h6v6h-6z"/></svg>Modelo</button>
+    <button data-ir="titulo" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M5 8V5h14v3M12 5v14M9 19h6"/></svg><span id="nome-aba">Título</span></button>
+    <button data-ir="cores" aria-pressed="false" id="aba-cores" hidden><svg viewBox="0 0 24 24"><path d="M12 3s6 6.500 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/></svg>Cores</button>
+    <button data-ir="foto" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 16l5-5 4 4 2-2 5 5M15.5 9h.01"/></svg>Foto</button>
+    <button data-ir="filtro" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="9" cy="10" r="5.5"/><circle cx="15" cy="14" r="5.5"/></svg>Filtro</button>
+    <button data-ir="textura" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 12 12 4M4 20 20 4M12 20l8-8"/></svg>Textura</button>
+  </nav>
+</main>
+
+<main id="recortar" class="recortar" role="tabpanel" aria-labelledby="aba-recortar" hidden>
+  <section class="tapete" id="tapete-recorte">
+    <div class="vazio" id="recorte-vazio">
+      <h2>Tire o fundo de uma foto</h2>
+      <p>Escolha a foto de uma pessoa ou de um produto. Você recebe um PNG sem fundo.</p>
+      <button class="principal" id="recorte-escolher">Escolher foto</button>
+      <p class="ou">Ou teste com uma destas</p>
+      <div class="fotos" id="recorte-fotos"></div>
+    </div>
+    <div class="area" id="recorte-area" hidden><div class="xadrez" id="xadrez"><canvas id="recorte" role="img" aria-label="Foto sem fundo"></canvas></div></div>
+    <div class="progresso" id="progresso" role="status" hidden><p id="progresso-texto"></p><div class="barra"><i id="progresso-barra"></i></div></div>
+  </section>
+  <div class="controles" id="recorte-controles" hidden>
+    <section class="painel">
+      <h2>Corrigir o recorte</h2>
+      <div class="linha tres" role="group" aria-label="Pincel">
+        <button class="botao" data-pincel="apagar" aria-pressed="false">Apagar</button>
+        <button class="botao" data-pincel="recuperar" aria-pressed="false">Recuperar</button>
+        <button class="botao" id="desfazer" disabled>Desfazer</button>
+      </div>
+      <label class="regua"><span>Pincel</span><input type="range" id="tam-pincel" min="1" max="20" step="0.5" value="6"></label>
+      <p class="ajuda" id="ajuda-pincel">Sobrou fundo? Escolha Apagar e pinte por cima. Faltou um pedaço? Use Recuperar.</p>
+    </section>
+    <section class="painel">
+      <h2>Fundo</h2>
+      <div class="cores" id="cores" role="group" aria-label="Cor do fundo"></div>
+      <label class="marcar"><input type="checkbox" id="aparar" checked> Cortar as sobras em volta</label>
+    </section>
+    <section class="painel acoes">
+      <button class="principal" id="recorte-baixar">Baixar PNG</button>
+      <button class="botao" id="recorte-usar">Usar na peça</button>
+      <button class="botao" id="recorte-trocar">Trocar foto</button>
+    </section>
+  </div>
+</main>
+
+<dialog id="janela-baixar" aria-labelledby="t-baixar">
+  <h2 id="t-baixar">Baixar a peça</h2>
+  <button class="opcao" data-baixar="png"><b>PNG</b><span>Melhor qualidade</span></button>
+  <button class="opcao" data-baixar="jpg"><b>JPG</b><span>Arquivo mais leve, bom para WhatsApp</span></button>
+  <button class="opcao" data-baixar="enviar" id="op-enviar" hidden><b>Compartilhar</b><span>Mandar direto para um app ou salvar nas fotos</span></button>
+  <form method="dialog"><button class="botao">Voltar</button></form>
+</dialog>
+<dialog id="janela-criar" aria-labelledby="t-criar" class="larga">
+  <h2 id="t-criar">Criar um modelo</h2>
+  <button class="referencia" id="ref"><span id="ref-texto">Envie a referência<small>Uma foto ou print de cardápio, cartaz, post, convite</small></span><img id="ref-img" alt="Sua referência" hidden></button>
+  <label class="campo" for="pedido">O que você quer mudar nela?</label>
+  <textarea id="pedido" rows="3" maxlength="1200" placeholder="Quero este cardápio com tema de Halloween, para uma hamburgueria"></textarea>
+  <label class="campo" for="formato-novo">Tamanho</label>
+  <select id="formato-novo"><option value="igual">Igual à referência</option><option value="post">Post (1080 x 1350)</option><option value="story">Story (1080 x 1920)</option></select>
+  <label class="marcar"><input type="checkbox" id="usar-textos"> Aproveitar os textos que estão na imagem</label>
+  <p class="aviso" id="erro-criar" role="alert" hidden></p>
+  <div class="linha"><button class="botao" id="cancelar-criar">Voltar</button><button class="principal" id="gerar">Criar modelo</button></div>
+</dialog>
+<dialog id="janela-tema" aria-labelledby="t-tema">
+  <h2 id="t-tema">Tema da interface</h2>
+  <div class="temas" id="temas"></div>
+  <form method="dialog"><button class="botao">Pronto</button></form>
+</dialog>
+<div class="solte" id="solte" hidden>Solte a foto aqui</div>
+<p class="recado" id="recado" role="status"></p>
+<input type="file" id="arquivo" accept="image/*" hidden>
+<noscript>Ative o JavaScript do navegador para usar esta ferramenta.</noscript>
+<script>
+if (location.protocol === 'file:') document.body.innerHTML = '<div style="max-width:34rem;margin:15vh auto;padding:0 1.5rem;font:1.1rem/1.5 system-ui"><h1>Falta publicar</h1><p>Esta ferramenta precisa estar em um endereço da web. Siga o passo a passo do arquivo README.md para colocar no GitHub Pages.</p></div>';
+</script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
