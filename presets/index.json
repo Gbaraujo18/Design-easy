@@ -1,0 +1,69 @@
+{
+ "nomeDaFerramenta": "Molde",
+ "presets": [
+  {
+   "categoria": "Cardápios",
+   "itens": [
+    "cardapio-halloween",
+    "combos-em-ondas",
+    "pratos-redondos",
+    "rock-bar",
+    "pizzaria-surf"
+   ]
+  },
+  {
+   "categoria": "Promoções",
+   "itens": [
+    "tres-ofertas",
+    "painel-da-semana"
+   ]
+  },
+  {
+   "categoria": "Comida",
+   "itens": [
+    "espeto-na-brasa",
+    "chope-e-espeto",
+    "mordida-gigante",
+    "hora-do-lanche",
+    "crocante"
+   ]
+  },
+  {
+   "categoria": "Eventos",
+   "itens": [
+    "show-de-rock",
+    "natal"
+   ]
+  },
+  {
+   "categoria": "Beleza",
+   "itens": [
+    "pele-iluminada",
+    "perfume"
+   ]
+  },
+  {
+   "categoria": "Imóveis",
+   "itens": [
+    "casa-nova"
+   ]
+  },
+  {
+   "categoria": "Esporte",
+   "itens": [
+    "dia-de-jogo"
+   ]
+  },
+  {
+   "categoria": "Só título e foto",
+   "itens": [
+    "manchete",
+    "janela",
+    "faixa",
+    "capa",
+    "etiqueta",
+    "sobreposto"
+   ]
+  }
+ ]
+}

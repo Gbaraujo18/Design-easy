@@ -1,0 +1,21 @@
+{
+  "nome": "Janela",
+  "titulo": "Um fim de semana longe de tudo",
+  "foto": "fotos/montanha.jpg",
+  "formatos": {
+    "post": {
+      "nome": "Post", "largura": 1080, "altura": 1350, "fundo": "#1d3a8a",
+      "camadas": [
+        {"tipo": "foto", "x": 190, "y": 80, "w": 700, "h": 850, "mascara": "arco"},
+        {"tipo": "titulo", "x": 90, "y": 980, "w": 900, "h": 290, "fonte": "Fraunces", "max": 112, "min": 44, "cor": "#f6e27a", "alinhar": "centro", "vertical": "meio", "entrelinha": 1.06, "peso": 500}
+      ]
+    },
+    "story": {
+      "nome": "Story", "largura": 1080, "altura": 1920, "fundo": "#1d3a8a",
+      "camadas": [
+        {"tipo": "foto", "x": 140, "y": 250, "w": 800, "h": 1010, "mascara": "arco"},
+        {"tipo": "titulo", "x": 90, "y": 1310, "w": 900, "h": 290, "fonte": "Fraunces", "max": 120, "min": 44, "cor": "#f6e27a", "alinhar": "centro", "vertical": "meio", "entrelinha": 1.06, "peso": 500}
+      ]
+    }
+  }
+}

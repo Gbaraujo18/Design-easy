@@ -1,0 +1,396 @@
+{
+ "livre": true,
+ "nome": "Cardápio Halloween",
+ "foto": "fotos/barista.jpg",
+ "cores": [
+  {
+   "id": "sombra",
+   "nome": "Fundo",
+   "cor": "#0f0a1f"
+  },
+  {
+   "id": "noite",
+   "nome": "Céu",
+   "cor": "#4a2a86"
+  },
+  {
+   "id": "abobora",
+   "nome": "Abóbora",
+   "cor": "#ff7d1f"
+  },
+  {
+   "id": "lua",
+   "nome": "Lua",
+   "cor": "#ffdf95"
+  },
+  {
+   "id": "claro",
+   "nome": "Texto",
+   "cor": "#fff4df"
+  },
+  {
+   "id": "veneno",
+   "nome": "Preços",
+   "cor": "#a6e85a"
+  }
+ ],
+ "formatos": {
+  "unico": {
+   "nome": "Peça",
+   "largura": 1080,
+   "altura": 1800,
+   "fundo": "sombra",
+   "camadas": [
+    {
+     "tipo": "degrade",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 700,
+     "de": [
+      0,
+      0
+     ],
+     "ate": [
+      0,
+      700
+     ],
+     "cores": [
+      [
+       0,
+       "sombra"
+      ],
+      [
+       0.55,
+       "noite"
+      ],
+      [
+       1,
+       "abobora/70"
+      ]
+     ]
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Lua",
+     "x": 310,
+     "y": 36,
+     "w": 460,
+     "h": 460,
+     "vb": "0 0 460 460",
+     "svg": "<circle cx='230' cy='230' r='226' fill='{lua}' opacity='.16'/><circle cx='230' cy='230' r='196' fill='{lua}'/><path d='M230 34a196 196 0 0 1 0 392 230 230 0 0 0 0-392z' fill='{abobora}' opacity='.22'/><g fill='{abobora}' opacity='.26'><ellipse cx='150' cy='150' rx='34' ry='30'/><ellipse cx='292' cy='120' rx='20' ry='17'/><ellipse cx='330' cy='236' rx='30' ry='26'/><ellipse cx='116' cy='250' rx='17' ry='15'/><circle cx='212' cy='92' r='9'/><circle cx='246' cy='188' r='12'/></g>"
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Casa assombrada",
+     "x": 0,
+     "y": 150,
+     "w": 1080,
+     "h": 560,
+     "vb": "0 0 1080 560",
+     "svg": "<path d='M0 430C140 380 260 372 380 352c90-14 220-18 320 0 130 22 250 34 380 82v126H0z' fill='{sombra}'/><g fill='{sombra}'><path d='M420 366V210l-16 4 66-92 64 86v-66l-14 5 62-122 60 122-14-5v66l58-62 60 72-14 2v146z'/><path d='M572 28V-6h5v14l22 7-22 8v8zM468 128v-26h4v26zM684 150v-22h4v22z'/><path d='M398 366l-10-40h16l-4-22h20v62zM676 366v-60h22l-6 24h18l-10 36z'/><path d='M300 372v-52l8-12 8 12v14h26v-14l8-12 8 12v14h26v-14l8-12 8 12v46zM700 366v-40l8-12 8 12v14h26v-14l8-12 8 12v16h26v-14l8-12 8 12v40z'/></g><g fill='{lua}'><path d='M566 118a16 16 0 0 1 32 0v34h-32zM446 206a13 13 0 0 1 26 0v32h-26zM648 214a13 13 0 0 1 26 0v32h-26zM542 232h28v40h-28zM594 232h28v40h-28zM444 280h28v36h-28zM650 282h28v36h-28z'/></g><g fill='{abobora}'><path d='M560 366v-46a22 22 0 0 1 44 0v46z'/></g><path d='M582 100v52M566 128h32M459 194v44M446 220h26M661 202v44M648 228h26M556 232v40M542 252h28M608 232v40M594 252h28M458 280v36M664 282v36M582 298v68' stroke='{sombra}' stroke-width='4' fill='none'/><g stroke='{sombra}' fill='none' stroke-linecap='round'><path d='M150 420c10-60-4-110 6-170' stroke-width='26'/><path d='M154 300c-30-30-60-34-92-66M156 270c10-40 44-56 60-96M154 330c34-14 50-34 88-40' stroke-width='12'/><path d='M96 262c-22 4-40-2-62 8M80 246c-4-22-16-34-18-58M194 214c20-4 34-18 54-20M206 192c-6-20-2-34-10-52M206 306c14 10 32 8 48 22M156 250c-8-30-26-44-24-78' stroke-width='6'/></g><g fill='{sombra}'><path d='M860 408v-60a26 26 0 0 1 52 0v66zM946 424v-44h-14v-14h14v-18h14v18h14v14h-14v48z'/></g>"
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Morcego grande",
+     "x": 96,
+     "y": 96,
+     "w": 230,
+     "h": 120,
+     "giro": -10,
+     "vb": "0 0 230 120",
+     "svg": "<path d='M115 40l-8-18-6 14C84 34 78 20 66 6 48 12 18 20 2 52c18-6 32-2 40 10 12-8 24-4 32 10 10-10 22-6 28 6l13 30 13-30c6-12 18-16 28-6 8-14 20-18 32-10 8-12 22-16 40-10-16-32-46-40-64-46-12 14-18 28-35 30l-6-14z' fill='{sombra}'/><circle cx='109' cy='46' r='3' fill='{veneno}'/><circle cx='121' cy='46' r='3' fill='{veneno}'/>"
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Morcego médio",
+     "x": 742,
+     "y": 70,
+     "w": 160,
+     "h": 90,
+     "giro": 12,
+     "vb": "0 0 230 120",
+     "svg": "<path d='M115 40l-8-18-6 14C84 34 78 20 66 6 48 12 18 20 2 52c18-6 32-2 40 10 12-8 24-4 32 10 10-10 22-6 28 6l13 30 13-30c6-12 18-16 28-6 8-14 20-18 32-10 8-12 22-16 40-10-16-32-46-40-64-46-12 14-18 28-35 30l-6-14z' fill='{sombra}'/><circle cx='109' cy='46' r='3.500' fill='{veneno}'/><circle cx='121' cy='46' r='3.500' fill='{veneno}'/>"
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Morcego pequeno",
+     "x": 905,
+     "y": 300,
+     "w": 100,
+     "h": 52,
+     "giro": -14,
+     "vb": "0 0 230 120",
+     "svg": "<path d='M115 40l-8-18-6 14C84 34 78 20 66 6 48 12 18 20 2 52c18-6 32-2 40 10 12-8 24-4 32 10 10-10 22-6 28 6l13 30 13-30c6-12 18-16 28-6 8-14 20-18 32-10 8-12 22-16 40-10-16-32-46-40-64-46-12 14-18 28-35 30l-6-14z' fill='{sombra}'/>"
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Teia de aranha",
+     "x": 830,
+     "y": 0,
+     "w": 250,
+     "h": 230,
+     "vb": "0 0 250 230",
+     "svg": "<g fill='none' stroke='{claro}' stroke-width='2.500' opacity='.55'><path d='M250 0L0 18M250 0L36 100M250 0L110 176M250 0L200 228M250 0L250 230'/><path d='M178 5c-2 14 0 20 10 24-4 14 2 22 14 26 0 14 8 20 22 20 6 10 14 14 26 12'/><path d='M112 10c-4 22 0 36 14 42-6 22 4 38 30 46 0 24 12 36 42 40 10 16 28 22 52 18'/><path d='M46 15c-6 32 2 52 22 60-10 32 6 58 48 72 0 30 20 48 62 52 16 18 40 26 72 20'/></g><path d='M126 120v40' stroke='{claro}' stroke-width='2' opacity='.55'/><g stroke='{claro}' stroke-width='2.500' fill='none'><path d='M118 170l-16-10-8 8M118 176l-18 2-6 10M134 170l16-10 8 8M134 176l18 2 6 10'/></g><ellipse cx='126' cy='176' rx='11' ry='14' fill='{claro}'/><circle cx='126' cy='160' r='6' fill='{claro}'/>"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Título",
+     "texto": "Cardápio assombrado",
+     "x": 56,
+     "y": 566,
+     "w": 968,
+     "h": 170,
+     "fonte": "Creepster",
+     "peso": 400,
+     "tam": 150,
+     "cor": "abobora",
+     "alinhar": "centro",
+     "vertical": "meio",
+     "entrelinha": 1
+    },
+    {
+     "tipo": "texto",
+     "nome": "Nome da casa",
+     "texto": "Nome da casa, hambúrgueres na brasa",
+     "x": 140,
+     "y": 744,
+     "w": 800,
+     "h": 48,
+     "fonte": "Special Elite",
+     "peso": 400,
+     "tam": 36,
+     "cor": "claro",
+     "alinhar": "centro",
+     "vertical": "meio"
+    },
+    {
+     "tipo": "forma",
+     "nome": "Divisória",
+     "x": 538,
+     "y": 868,
+     "w": 4,
+     "h": 690,
+     "cor": "noite",
+     "raio": 2
+    },
+    {
+     "tipo": "texto",
+     "nome": "Seção hambúrgueres",
+     "texto": "Hambúrgueres",
+     "x": 64,
+     "y": 852,
+     "w": 440,
+     "h": 70,
+     "fonte": "Creepster",
+     "peso": 400,
+     "tam": 68,
+     "cor": "abobora",
+     "vertical": "meio"
+    },
+    {
+     "tipo": "lista",
+     "nome": "Hambúrgueres",
+     "x": 64,
+     "y": 944,
+     "w": 440,
+     "h": 620,
+     "fonte": "Oswald",
+     "peso": 500,
+     "fonteDescricao": "Nunito",
+     "tam": 38,
+     "min": 24,
+     "cor": "claro",
+     "corPreco": "veneno",
+     "corDescricao": "claro",
+     "pontilhado": true,
+     "itens": [
+      {
+       "nome": "Zumbi",
+       "preco": "R$ 34",
+       "descricao": "Carne na brasa, cheddar derretido e picles"
+      },
+      {
+       "nome": "Vampiro",
+       "preco": "R$ 38",
+       "descricao": "Molho de beterraba, queijo de cabra e rúcula"
+      },
+      {
+       "nome": "Lobisomem",
+       "preco": "R$ 42",
+       "descricao": "Duas carnes, bacon e cebola crocante"
+      },
+      {
+       "nome": "Múmia",
+       "preco": "R$ 36",
+       "descricao": "Frango empanado enrolado em mussarela"
+      },
+      {
+       "nome": "Bruxa",
+       "preco": "R$ 32",
+       "descricao": "Cogumelos, abóbora assada e maionese verde"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "nome": "Seção porções",
+     "texto": "Porções macabras",
+     "x": 576,
+     "y": 852,
+     "w": 440,
+     "h": 70,
+     "fonte": "Creepster",
+     "peso": 400,
+     "tam": 68,
+     "cor": "abobora",
+     "vertical": "meio"
+    },
+    {
+     "tipo": "lista",
+     "nome": "Porções",
+     "x": 576,
+     "y": 944,
+     "w": 440,
+     "h": 250,
+     "fonte": "Oswald",
+     "peso": 500,
+     "fonteDescricao": "Nunito",
+     "tam": 38,
+     "min": 24,
+     "cor": "claro",
+     "corPreco": "veneno",
+     "corDescricao": "claro",
+     "pontilhado": true,
+     "itens": [
+      {
+       "nome": "Dedos de bruxa",
+       "preco": "R$ 24",
+       "descricao": "Palitos de queijo com geleia de pimenta"
+      },
+      {
+       "nome": "Ossinhos",
+       "preco": "R$ 29",
+       "descricao": "Costelinha com barbecue escuro"
+      },
+      {
+       "nome": "Fritas da cripta",
+       "preco": "R$ 19",
+       "descricao": ""
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "nome": "Seção bebidas",
+     "texto": "Poções",
+     "x": 576,
+     "y": 1226,
+     "w": 440,
+     "h": 70,
+     "fonte": "Creepster",
+     "peso": 400,
+     "tam": 68,
+     "cor": "abobora",
+     "vertical": "meio"
+    },
+    {
+     "tipo": "lista",
+     "nome": "Bebidas",
+     "x": 576,
+     "y": 1318,
+     "w": 440,
+     "h": 240,
+     "fonte": "Oswald",
+     "peso": 500,
+     "fonteDescricao": "Nunito",
+     "tam": 38,
+     "min": 24,
+     "cor": "claro",
+     "corPreco": "veneno",
+     "corDescricao": "claro",
+     "pontilhado": true,
+     "itens": [
+      {
+       "nome": "Sangue de morango",
+       "preco": "R$ 14",
+       "descricao": ""
+      },
+      {
+       "nome": "Veneno de limão",
+       "preco": "R$ 12",
+       "descricao": ""
+      },
+      {
+       "nome": "Milk-shake fantasma",
+       "preco": "R$ 22",
+       "descricao": ""
+      },
+      {
+       "nome": "Chope da meia-noite",
+       "preco": "R$ 15",
+       "descricao": ""
+      }
+     ]
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Chão",
+     "x": 0,
+     "y": 1660,
+     "w": 1080,
+     "h": 140,
+     "vb": "0 0 1080 140",
+     "svg": "<path d='M0 70C160 20 330 58 520 48s360-50 560-6v98H0z' fill='{noite}'/><path d='M0 104c200-34 420-10 600-20s320-26 480-2v58H0z' fill='{noite}' opacity='.6'/>"
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Abóbora grande",
+     "x": 40,
+     "y": 1582,
+     "w": 250,
+     "h": 212,
+     "vb": "0 0 250 212",
+     "svg": "<path d='M118 44c-4-16-2-30-18-40l24-4c10 12 12 26 14 44z' fill='{veneno}'/><path d='M130 36c26-20 44-6 60-14-4 20-34 26-58 20z' fill='{veneno}'/><ellipse cx='125' cy='122' rx='120' ry='84' fill='{abobora}'/><g fill='{sombra}' opacity='.16'><path d='M52 54C14 74-2 104 6 146c8 32 34 50 60 56-32-40-38-100-14-148zM198 54c38 20 54 50 46 92-8 32-34 50-60 56 32-40 38-100 14-148z'/></g><path d='M92 42c-22 44-22 112 0 160M158 42c22 44 22 112 0 160' stroke='{sombra}' stroke-width='4' opacity='.24' fill='none'/><ellipse cx='70' cy='72' rx='16' ry='9' fill='{lua}' opacity='.45' transform='rotate(-28 70 72)'/><g fill='{sombra}'><path d='M54 112l42-34 12 38zM196 112l-42-34-12 38zM125 118l12 20h-24z'/><path d='M44 142c20 10 34 8 42 4l8 14 14-10 17 6 17-6 14 10 8-14c8 4 22 6 42-4-10 36-42 52-81 52s-71-16-81-52z'/></g><g fill='{lua}'><path d='M68 109l24-20 7 22zM182 109l-24-20-7 22z'/><path d='M66 158c12 0 18-2 20-4l8 16 16-12 15 6 15-6 16 12 8-16c2 2 8 4 20 4-12 18-34 26-59 26s-47-8-59-26z' opacity='.85'/></g>"
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Abóbora pequena",
+     "x": 262,
+     "y": 1666,
+     "w": 138,
+     "h": 116,
+     "vb": "0 0 250 212",
+     "svg": "<path d='M118 44c-4-16-2-30-18-40l24-4c10 12 12 26 14 44z' fill='{veneno}'/><ellipse cx='125' cy='122' rx='120' ry='84' fill='{abobora}'/><path d='M198 54c38 20 54 50 46 92-8 32-34 50-60 56 32-40 38-100 14-148z' fill='{sombra}' opacity='.18'/><path d='M92 42c-22 44-22 112 0 160M158 42c22 44 22 112 0 160' stroke='{sombra}' stroke-width='5' opacity='.24' fill='none'/><circle cx='84' cy='104' r='20' fill='{sombra}'/><circle cx='166' cy='104' r='20' fill='{sombra}'/><circle cx='88' cy='108' r='9' fill='{lua}'/><circle cx='170' cy='108' r='9' fill='{lua}'/><path d='M80 146h90c-6 28-24 38-45 38s-39-10-45-38z' fill='{sombra}'/><path d='M108 146h18v16h-18z' fill='{abobora}'/>"
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Fantasma",
+     "x": 858,
+     "y": 1560,
+     "w": 168,
+     "h": 216,
+     "giro": 6,
+     "vb": "0 0 168 216",
+     "svg": "<path d='M84 6C40 6 20 42 20 84c0 14-16 20-16 38 0 12 12 12 18 6-2 30-6 56-14 80 16 6 26-10 38-12s20 14 34 12 20-16 34-12 22 16 38 8c-10-22-12-46-12-72 8 6 22 2 20-12-2-16-12-20-12-36 0-42-20-78-64-78z' fill='{claro}'/><path d='M112 14c22 14 32 40 32 70 0 14 10 22 12 36 2 14-12 18-20 12 0 26 2 50 12 72-12 6-20 0-28-4 6-60 14-130-8-186z' fill='{noite}' opacity='.24'/><g fill='{sombra}'><ellipse cx='64' cy='74' rx='10' ry='14'/><ellipse cx='102' cy='74' rx='10' ry='14'/><ellipse cx='83' cy='108' rx='13' ry='17'/></g><circle cx='67' cy='69' r='3.500' fill='{claro}'/><circle cx='105' cy='69' r='3.500' fill='{claro}'/><g fill='{abobora}' opacity='.5'><ellipse cx='46' cy='94' rx='9' ry='5'/><ellipse cx='120' cy='94' rx='9' ry='5'/></g>"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Rodapé",
+     "texto": "Só até a meia-noite de 31 de outubro",
+     "x": 420,
+     "y": 1586,
+     "w": 420,
+     "h": 104,
+     "fonte": "Special Elite",
+     "peso": 400,
+     "tam": 36,
+     "cor": "lua",
+     "alinhar": "centro",
+     "vertical": "meio",
+     "entrelinha": 1.3
+    }
+   ]
+  }
+ }
+}

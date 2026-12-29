@@ -1,0 +1,92 @@
+{
+ "livre": true,
+ "nome": "Perfume",
+ "foto": "fotos/barista.jpg",
+ "cores": [
+  {
+   "id": "sombra",
+   "nome": "Texto",
+   "cor": "#3d2107"
+  },
+  {
+   "id": "claro",
+   "nome": "Claro",
+   "cor": "#fff3da"
+  }
+ ],
+ "formatos": {
+  "unico": {
+   "nome": "Peça",
+   "largura": 1080,
+   "altura": 1350,
+   "fundo": "claro",
+   "camadas": [
+    {
+     "tipo": "foto",
+     "src": "fotos/perfume.jpg",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "tipo": "texto",
+     "nome": "Título",
+     "texto": "Fica no ar",
+     "x": 80,
+     "y": 80,
+     "w": 920,
+     "h": 220,
+     "fonte": "DM Serif Display",
+     "max": 230,
+     "min": 92,
+     "cor": "sombra",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400
+    },
+    {
+     "tipo": "texto",
+     "nome": "Subtítulo",
+     "texto": "O perfume que chega antes de você",
+     "x": 560,
+     "y": 1080,
+     "w": 440,
+     "h": 120,
+     "fonte": "Nunito",
+     "max": 42,
+     "min": 17,
+     "cor": "sombra",
+     "entrelinha": 1.25,
+     "vertical": "topo",
+     "alinhar": "esquerda",
+     "peso": 700
+    },
+    {
+     "tipo": "texto",
+     "nome": "Botão",
+     "texto": "Sinta o cheiro",
+     "x": 560,
+     "y": 1208,
+     "w": 400,
+     "h": 92,
+     "fonte": "Nunito",
+     "max": 38,
+     "min": 15,
+     "cor": "claro",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "esquerda",
+     "peso": 800,
+     "marca": {
+      "cor": "sombra",
+      "x": 34,
+      "y": 22,
+      "raio": 0
+     }
+    }
+   ]
+  }
+ }
+}

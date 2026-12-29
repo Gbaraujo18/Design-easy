@@ -1,0 +1,23 @@
+{
+  "nome": "Manchete",
+  "titulo": "Seu café da manhã acabou de mudar",
+  "foto": "fotos/barista.jpg",
+  "formatos": {
+    "post": {
+      "nome": "Post", "largura": 1080, "altura": 1350, "fundo": "#1b1310",
+      "camadas": [
+        {"tipo": "foto", "x": 0, "y": 0, "w": 1080, "h": 1350},
+        {"tipo": "degrade", "x": 0, "y": 480, "w": 1080, "h": 870, "de": [0, 480], "ate": [0, 1350], "cores": [[0, "rgba(12,8,6,0)"], [0.45, "rgba(12,8,6,.55)"], [1, "rgba(12,8,6,.92)"]]},
+        {"tipo": "titulo", "x": 64, "y": 700, "w": 952, "h": 586, "fonte": "Anton", "max": 210, "min": 64, "cor": "#ffffff", "alinhar": "esquerda", "vertical": "base", "entrelinha": 1.16, "caixa": "alta"}
+      ]
+    },
+    "story": {
+      "nome": "Story", "largura": 1080, "altura": 1920, "fundo": "#1b1310",
+      "camadas": [
+        {"tipo": "foto", "x": 0, "y": 0, "w": 1080, "h": 1920},
+        {"tipo": "degrade", "x": 0, "y": 700, "w": 1080, "h": 1220, "de": [0, 700], "ate": [0, 1920], "cores": [[0, "rgba(12,8,6,0)"], [0.45, "rgba(12,8,6,.55)"], [1, "rgba(12,8,6,.92)"]]},
+        {"tipo": "titulo", "x": 64, "y": 900, "w": 952, "h": 680, "fonte": "Anton", "max": 220, "min": 64, "cor": "#ffffff", "alinhar": "esquerda", "vertical": "base", "entrelinha": 1.16, "caixa": "alta"}
+      ]
+    }
+  }
+}

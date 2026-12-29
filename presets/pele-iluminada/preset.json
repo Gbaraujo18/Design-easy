@@ -1,0 +1,122 @@
+{
+ "livre": true,
+ "nome": "Pele iluminada",
+ "foto": "fotos/barista.jpg",
+ "cores": [
+  {
+   "id": "fundo",
+   "nome": "Fundo",
+   "cor": "#f3ddd0"
+  },
+  {
+   "id": "tinta",
+   "nome": "Texto",
+   "cor": "#5b2418"
+  },
+  {
+   "id": "claro",
+   "nome": "Claro",
+   "cor": "#fffaf5"
+  }
+ ],
+ "formatos": {
+  "unico": {
+   "nome": "Peça",
+   "largura": 1080,
+   "altura": 1350,
+   "fundo": "fundo",
+   "camadas": [
+    {
+     "tipo": "foto",
+     "src": "fotos/pele.jpg",
+     "x": 480,
+     "y": 0,
+     "w": 600,
+     "h": 1000
+    },
+    {
+     "tipo": "foto",
+     "src": "fotos/perfume.jpg",
+     "x": 70,
+     "y": 640,
+     "w": 470,
+     "h": 560
+    },
+    {
+     "tipo": "texto",
+     "nome": "Título",
+     "texto": "Sua pele pede sol",
+     "x": 70,
+     "y": 90,
+     "w": 390,
+     "h": 520,
+     "fonte": "DM Serif Display",
+     "max": 190,
+     "min": 76,
+     "cor": "tinta",
+     "entrelinha": 0.98,
+     "vertical": "topo",
+     "alinhar": "esquerda",
+     "peso": 400
+    },
+    {
+     "tipo": "texto",
+     "nome": "Subtítulo",
+     "texto": "Brilho leve, do café da manhã ao fim do dia",
+     "x": 590,
+     "y": 1040,
+     "w": 420,
+     "h": 150,
+     "fonte": "Nunito",
+     "max": 38,
+     "min": 15,
+     "cor": "tinta",
+     "entrelinha": 1.3,
+     "vertical": "topo",
+     "alinhar": "esquerda",
+     "peso": 600
+    },
+    {
+     "tipo": "texto",
+     "nome": "Botão",
+     "texto": "Experimente",
+     "x": 590,
+     "y": 1205,
+     "w": 420,
+     "h": 94,
+     "fonte": "Nunito",
+     "max": 40,
+     "min": 16,
+     "cor": "claro",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "esquerda",
+     "peso": 800,
+     "marca": {
+      "cor": "tinta",
+      "x": 36,
+      "y": 22,
+      "raio": 40
+     }
+    },
+    {
+     "tipo": "texto",
+     "nome": "Marca",
+     "texto": "Nome da marca",
+     "x": 70,
+     "y": 1236,
+     "w": 440,
+     "h": 50,
+     "fonte": "DM Serif Display",
+     "max": 42,
+     "min": 17,
+     "cor": "tinta",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "esquerda",
+     "peso": 400
+    }
+   ]
+  }
+ }
+}

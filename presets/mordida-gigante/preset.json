@@ -1,0 +1,122 @@
+{
+ "livre": true,
+ "nome": "Mordida gigante",
+ "foto": "fotos/barista.jpg",
+ "cores": [
+  {
+   "id": "fundo",
+   "nome": "Fundo",
+   "cor": "#ffc21a"
+  },
+  {
+   "id": "forte",
+   "nome": "Título",
+   "cor": "#b81f12"
+  },
+  {
+   "id": "claro",
+   "nome": "Claro",
+   "cor": "#fffaf0"
+  }
+ ],
+ "formatos": {
+  "unico": {
+   "nome": "Peça",
+   "largura": 1080,
+   "altura": 1350,
+   "fundo": "fundo",
+   "camadas": [
+    {
+     "tipo": "desenho",
+     "nome": "Mesa",
+     "x": 0,
+     "y": 1010,
+     "w": 1080,
+     "h": 340,
+     "vb": "0 0 1080 340",
+     "svg": "<path d='M0 40Q540-40 1080 40V340H0z' fill='{forte}'/>"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Título, linha 1",
+     "texto": "Morde",
+     "x": 40,
+     "y": 80,
+     "w": 1000,
+     "h": 350,
+     "fonte": "Anton",
+     "max": 480,
+     "min": 192,
+     "cor": "forte",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400,
+     "caixa": "alta"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Título, linha 2",
+     "texto": "grande",
+     "x": 40,
+     "y": 440,
+     "w": 1000,
+     "h": 350,
+     "fonte": "Anton",
+     "max": 480,
+     "min": 192,
+     "cor": "claro",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400,
+     "caixa": "alta"
+    },
+    {
+     "tipo": "foto",
+     "src": "fotos/burger-duplo.webp",
+     "x": 270,
+     "y": 650,
+     "w": 540,
+     "h": 540,
+     "encaixe": "conter",
+     "giro": -6
+    },
+    {
+     "tipo": "texto",
+     "nome": "Subtítulo",
+     "texto": "Dois andares de queijo derretendo",
+     "x": 120,
+     "y": 1186,
+     "w": 840,
+     "h": 54,
+     "fonte": "Nunito",
+     "max": 46,
+     "min": 18,
+     "cor": "claro",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 800
+    },
+    {
+     "tipo": "texto",
+     "nome": "Botão",
+     "texto": "Quero um",
+     "x": 340,
+     "y": 1258,
+     "w": 400,
+     "h": 56,
+     "fonte": "Archivo Black",
+     "max": 44,
+     "min": 18,
+     "cor": "fundo",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400
+    }
+   ]
+  }
+ }
+}

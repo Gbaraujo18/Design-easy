@@ -1,0 +1,152 @@
+{
+ "livre": true,
+ "nome": "Crocante",
+ "foto": "fotos/barista.jpg",
+ "cores": [
+  {
+   "id": "sombra",
+   "nome": "Sombra",
+   "cor": "#160b05"
+  },
+  {
+   "id": "claro",
+   "nome": "Texto",
+   "cor": "#fff6e6"
+  },
+  {
+   "id": "ouro",
+   "nome": "Destaque",
+   "cor": "#ffb52e"
+  }
+ ],
+ "formatos": {
+  "unico": {
+   "nome": "Peça",
+   "largura": 1080,
+   "altura": 1350,
+   "fundo": "sombra",
+   "camadas": [
+    {
+     "tipo": "foto",
+     "src": "fotos/frango-b.jpg",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "tipo": "degrade",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 560,
+     "de": [
+      0,
+      0
+     ],
+     "ate": [
+      0,
+      560
+     ],
+     "cores": [
+      [
+       0,
+       "sombra/90"
+      ],
+      [
+       1,
+       "sombra/0"
+      ]
+     ]
+    },
+    {
+     "tipo": "degrade",
+     "x": 0,
+     "y": 850,
+     "w": 1080,
+     "h": 500,
+     "de": [
+      0,
+      850
+     ],
+     "ate": [
+      0,
+      1350
+     ],
+     "cores": [
+      [
+       0,
+       "sombra/0"
+      ],
+      [
+       0.5,
+       "sombra/88"
+      ],
+      [
+       1,
+       "sombra"
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "nome": "Título",
+     "texto": "Escuta esse croc",
+     "x": 60,
+     "y": 80,
+     "w": 960,
+     "h": 300,
+     "fonte": "Anton",
+     "max": 300,
+     "min": 120,
+     "cor": "claro",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400,
+     "caixa": "alta"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Subtítulo",
+     "texto": "Frango sequinho por fora e suculento por dentro",
+     "x": 140,
+     "y": 1080,
+     "w": 800,
+     "h": 110,
+     "fonte": "Nunito",
+     "max": 44,
+     "min": 18,
+     "cor": "claro",
+     "entrelinha": 1.2,
+     "vertical": "topo",
+     "alinhar": "centro",
+     "peso": 700
+    },
+    {
+     "tipo": "texto",
+     "nome": "Botão",
+     "texto": "Peça agora",
+     "x": 340,
+     "y": 1210,
+     "w": 400,
+     "h": 92,
+     "fonte": "Archivo Black",
+     "max": 42,
+     "min": 17,
+     "cor": "sombra",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400,
+     "marca": {
+      "cor": "ouro",
+      "x": 40,
+      "y": 20,
+      "raio": 8
+     }
+    }
+   ]
+  }
+ }
+}

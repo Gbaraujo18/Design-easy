@@ -1,0 +1,114 @@
+{
+ "livre": true,
+ "nome": "Casa nova",
+ "foto": "fotos/barista.jpg",
+ "cores": [
+  {
+   "id": "fundo",
+   "nome": "Fundo",
+   "cor": "#e6ddd3"
+  },
+  {
+   "id": "tinta",
+   "nome": "Texto",
+   "cor": "#22352d"
+  },
+  {
+   "id": "terra",
+   "nome": "Destaque",
+   "cor": "#b7592b"
+  }
+ ],
+ "formatos": {
+  "unico": {
+   "nome": "Peça",
+   "largura": 1080,
+   "altura": 1350,
+   "fundo": "fundo",
+   "camadas": [
+    {
+     "tipo": "foto",
+     "src": "fotos/arquitetura.jpg",
+     "x": 330,
+     "y": 0,
+     "w": 750,
+     "h": 980
+    },
+    {
+     "tipo": "texto",
+     "nome": "Título",
+     "texto": "Abra a porta e fique",
+     "x": 70,
+     "y": 700,
+     "w": 820,
+     "h": 420,
+     "fonte": "Fraunces",
+     "max": 190,
+     "min": 76,
+     "cor": "tinta",
+     "entrelinha": 0.98,
+     "vertical": "base",
+     "alinhar": "esquerda",
+     "peso": 600
+    },
+    {
+     "tipo": "texto",
+     "nome": "Subtítulo",
+     "texto": "Luz da manhã, silêncio e espaço para crescer",
+     "x": 70,
+     "y": 1150,
+     "w": 620,
+     "h": 110,
+     "fonte": "Nunito",
+     "max": 40,
+     "min": 16,
+     "cor": "tinta",
+     "entrelinha": 1.25,
+     "vertical": "topo",
+     "alinhar": "esquerda",
+     "peso": 600
+    },
+    {
+     "tipo": "texto",
+     "nome": "Marca",
+     "texto": "Nome da\nimobiliária",
+     "x": 70,
+     "y": 80,
+     "w": 230,
+     "h": 120,
+     "fonte": "Nunito",
+     "max": 34,
+     "min": 14,
+     "cor": "tinta",
+     "entrelinha": 1.12,
+     "vertical": "topo",
+     "alinhar": "esquerda",
+     "peso": 800
+    },
+    {
+     "tipo": "texto",
+     "nome": "Botão",
+     "texto": "Agende a visita",
+     "x": 720,
+     "y": 1165,
+     "w": 290,
+     "h": 86,
+     "fonte": "Nunito",
+     "max": 34,
+     "min": 14,
+     "cor": "fundo",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 800,
+     "marca": {
+      "cor": "terra",
+      "x": 26,
+      "y": 22,
+      "raio": 0
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "livre": true,
+ "nome": "Espeto na brasa",
+ "foto": "fotos/barista.jpg",
+ "cores": [
+  {
+   "id": "fundo",
+   "nome": "Fundo",
+   "cor": "#2a0906"
+  },
+  {
+   "id": "fogo",
+   "nome": "Fogo",
+   "cor": "#e2571b"
+  },
+  {
+   "id": "ouro",
+   "nome": "Dourado",
+   "cor": "#ffc247"
+  },
+  {
+   "id": "claro",
+   "nome": "Texto",
+   "cor": "#fff4e2"
+  }
+ ],
+ "formatos": {
+  "unico": {
+   "nome": "Peça",
+   "largura": 1080,
+   "altura": 1350,
+   "fundo": "fundo",
+   "camadas": [
+    {
+     "tipo": "foto",
+     "src": "fotos/espeto-largo.jpg",
+     "x": 0,
+     "y": 470,
+     "w": 1080,
+     "h": 880
+    },
+    {
+     "tipo": "degrade",
+     "x": 0,
+     "y": 470,
+     "w": 1080,
+     "h": 430,
+     "de": [
+      0,
+      470
+     ],
+     "ate": [
+      0,
+      900
+     ],
+     "cores": [
+      [
+       0,
+       "fundo"
+      ],
+      [
+       1,
+       "fundo/0"
+      ]
+     ]
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Chama",
+     "x": -60,
+     "y": 300,
+     "w": 250,
+     "h": 345.0,
+     "vb": "0 0 200 276",
+     "svg": "<path d='M100 0c14 60-34 86-46 130-10-14-14-28-12-46C10 118-8 168 8 214c14 40 52 62 92 62s84-24 94-66c12-50-12-90-36-116 2 20-2 34-12 46C142 84 134 34 100 0z' fill='{fogo}'/><path d='M104 112c4 36-34 52-40 88-4 34 14 56 40 56s42-20 40-50c-2-20-12-32-18-44-2 12-6 18-12 24 2-26-2-52-10-74z' fill='{ouro}'/>",
+     "giro": -8
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Chama",
+     "x": 900,
+     "y": 220,
+     "w": 230,
+     "h": 317.4,
+     "vb": "0 0 200 276",
+     "svg": "<path d='M100 0c14 60-34 86-46 130-10-14-14-28-12-46C10 118-8 168 8 214c14 40 52 62 92 62s84-24 94-66c12-50-12-90-36-116 2 20-2 34-12 46C142 84 134 34 100 0z' fill='{fogo}'/><path d='M104 112c4 36-34 52-40 88-4 34 14 56 40 56s42-20 40-50c-2-20-12-32-18-44-2 12-6 18-12 24 2-26-2-52-10-74z' fill='{ouro}'/>",
+     "giro": 10
+    },
+    {
+     "tipo": "texto",
+     "nome": "Título",
+     "texto": "O espetinho que segura a mesa inteira",
+     "x": 90,
+     "y": 90,
+     "w": 900,
+     "h": 330,
+     "fonte": "Archivo Black",
+     "max": 118,
+     "min": 47,
+     "cor": "claro",
+     "entrelinha": 1.06,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400
+    },
+    {
+     "tipo": "texto",
+     "nome": "Subtítulo",
+     "texto": "Carne no ponto, chope gelado e conversa boa",
+     "x": 180,
+     "y": 440,
+     "w": 720,
+     "h": 90,
+     "fonte": "Nunito",
+     "max": 40,
+     "min": 16,
+     "cor": "ouro",
+     "entrelinha": 1.2,
+     "vertical": "topo",
+     "alinhar": "centro",
+     "peso": 700
+    },
+    {
+     "tipo": "texto",
+     "nome": "Botão",
+     "texto": "Peça o seu",
+     "x": 340,
+     "y": 1168,
+     "w": 400,
+     "h": 114,
+     "fonte": "Archivo Black",
+     "max": 46,
+     "min": 18,
+     "cor": "fundo",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400,
+     "marca": {
+      "cor": "ouro",
+      "x": 44,
+      "y": 28,
+      "raio": 50
+     }
+    }
+   ]
+  }
+ }
+}

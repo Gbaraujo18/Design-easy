@@ -1,0 +1,23 @@
+{
+  "nome": "Faixa",
+  "titulo": "Organize a semana em dez minutos",
+  "foto": "fotos/mesa-amarela.jpg",
+  "formatos": {
+    "post": {
+      "nome": "Post", "largura": 1080, "altura": 1350, "fundo": "#e8402a",
+      "camadas": [
+        {"tipo": "foto", "x": 0, "y": 0, "w": 1080, "h": 860},
+        {"tipo": "forma", "x": 0, "y": 0, "w": 1080, "h": 1350, "cor": "#e8402a", "pontos": [[0, 800], [1080, 660], [1080, 1350], [0, 1350]]},
+        {"tipo": "titulo", "x": 64, "y": 868, "w": 952, "h": 418, "fonte": "Archivo", "max": 150, "min": 48, "cor": "#ffffff", "alinhar": "esquerda", "vertical": "base", "entrelinha": 1.0, "peso": 800}
+      ]
+    },
+    "story": {
+      "nome": "Story", "largura": 1080, "altura": 1920, "fundo": "#e8402a",
+      "camadas": [
+        {"tipo": "foto", "x": 0, "y": 0, "w": 1080, "h": 1220},
+        {"tipo": "forma", "x": 0, "y": 0, "w": 1080, "h": 1920, "cor": "#e8402a", "pontos": [[0, 1080], [1080, 940], [1080, 1920], [0, 1920]]},
+        {"tipo": "titulo", "x": 64, "y": 1150, "w": 952, "h": 430, "fonte": "Archivo", "max": 156, "min": 48, "cor": "#ffffff", "alinhar": "esquerda", "vertical": "topo", "entrelinha": 1.0, "peso": 800}
+      ]
+    }
+  }
+}

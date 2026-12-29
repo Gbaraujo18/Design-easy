@@ -1,0 +1,498 @@
+{
+ "livre": true,
+ "nome": "Pizzaria surf",
+ "foto": "fotos/barista.jpg",
+ "cores": [
+  {
+   "id": "papel",
+   "nome": "Papel",
+   "cor": "#f4e4bd"
+  },
+  {
+   "id": "mar",
+   "nome": "Lateral",
+   "cor": "#0e4f5c"
+  },
+  {
+   "id": "tinta",
+   "nome": "Traço",
+   "cor": "#16282c"
+  },
+  {
+   "id": "coral",
+   "nome": "Títulos",
+   "cor": "#d8492b"
+  },
+  {
+   "id": "claro",
+   "nome": "Texto claro",
+   "cor": "#fdf3da"
+  }
+ ],
+ "formatos": {
+  "unico": {
+   "nome": "Peça",
+   "largura": 1080,
+   "altura": 1500,
+   "fundo": "papel",
+   "camadas": [
+    {
+     "tipo": "desenho",
+     "nome": "Lateral",
+     "x": 724,
+     "y": 0,
+     "w": 356,
+     "h": 1500,
+     "vb": "0 0 356 1500",
+     "svg": "<path d='M14 0C2 60 22 120 8 190s14 130 2 200 12 140 0 210 14 120 2 190 10 140 0 210 12 130 0 200 14 100 4 160 8 90 2 140H356V0z' fill='{mar}'/>"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Seção",
+     "texto": "Da horta",
+     "x": 56,
+     "y": 60,
+     "w": 320,
+     "h": 80,
+     "fonte": "Rye",
+     "max": 62,
+     "min": 25,
+     "cor": "tinta",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "esquerda",
+     "peso": 400
+    },
+    {
+     "tipo": "texto",
+     "nome": "Frase",
+     "texto": "saladas fresquinhas",
+     "x": 56,
+     "y": 140,
+     "w": 300,
+     "h": 34,
+     "fonte": "Nunito",
+     "max": 26,
+     "min": 10,
+     "cor": "tinta",
+     "entrelinha": 1.12,
+     "vertical": "topo",
+     "alinhar": "esquerda",
+     "peso": 600,
+     "italico": false
+    },
+    {
+     "tipo": "lista",
+     "nome": "Saladas",
+     "x": 56,
+     "y": 196,
+     "w": 300,
+     "h": 270,
+     "fonte": "Chewy",
+     "peso": 500,
+     "max": 38,
+     "min": 21,
+     "cor": "coral",
+     "itens": [
+      {
+       "nome": "Romana",
+       "preco": "R$ 24",
+       "descricao": "pepino, tomate e cebola roxa"
+      },
+      {
+       "nome": "Espinafre",
+       "preco": "R$ 26",
+       "descricao": "laranja, palmito e rabanete"
+      }
+     ],
+     "fonteDescricao": "Nunito",
+     "corDescricao": "tinta",
+     "corPreco": "tinta"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Seção",
+     "texto": "Fatias",
+     "x": 404,
+     "y": 60,
+     "w": 300,
+     "h": 80,
+     "fonte": "Rye",
+     "max": 62,
+     "min": 25,
+     "cor": "tinta",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "esquerda",
+     "peso": 400
+    },
+    {
+     "tipo": "texto",
+     "nome": "Frase",
+     "texto": "para comer na mão",
+     "x": 404,
+     "y": 140,
+     "w": 300,
+     "h": 34,
+     "fonte": "Nunito",
+     "max": 26,
+     "min": 10,
+     "cor": "tinta",
+     "entrelinha": 1.12,
+     "vertical": "topo",
+     "alinhar": "esquerda",
+     "peso": 600
+    },
+    {
+     "tipo": "lista",
+     "nome": "Fatias",
+     "x": 404,
+     "y": 196,
+     "w": 296,
+     "h": 420,
+     "fonte": "Chewy",
+     "peso": 500,
+     "max": 38,
+     "min": 21,
+     "cor": "coral",
+     "itens": [
+      {
+       "nome": "Areia",
+       "preco": "R$ 12",
+       "descricao": "molho e parmesão"
+      },
+      {
+       "nome": "Quebra-mar",
+       "preco": "R$ 14",
+       "descricao": "muçarela e calabresa"
+      },
+      {
+       "nome": "Verão",
+       "preco": "R$ 15",
+       "descricao": "azeitona, cogumelo e tomate"
+      }
+     ],
+     "fonteDescricao": "Nunito",
+     "corDescricao": "tinta",
+     "corPreco": "tinta"
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Prancha",
+     "x": 66,
+     "y": 480,
+     "w": 110,
+     "h": 220,
+     "vb": "0 0 110 220",
+     "svg": "<g fill='none' stroke='{tinta}' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M55 6c40 50 46 140 0 208C9 146 15 56 55 6zM55 8v204M22 90c20 10 46 10 66 0M20 118c22 10 48 10 70 0'/></g>",
+     "giro": -14
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Sol",
+     "x": 214,
+     "y": 512,
+     "w": 140,
+     "h": 140,
+     "vb": "0 0 140 140",
+     "svg": "<g fill='none' stroke='{tinta}' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><circle cx='70' cy='70' r='30'/><path d='M70 8v20M70 112v20M8 70h20M112 70h20M26 26l14 14M100 100l14 14M114 26l-14 14M40 100l-14 14M58 66h2M82 66h2M58 80c8 8 16 8 24 0'/></g>"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Seção",
+     "texto": "Pizzas inteiras",
+     "x": 56,
+     "y": 710,
+     "w": 480,
+     "h": 90,
+     "fonte": "Rye",
+     "max": 72,
+     "min": 29,
+     "cor": "tinta",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "esquerda",
+     "peso": 400
+    },
+    {
+     "tipo": "texto",
+     "nome": "Frase",
+     "texto": "massa fina, borda alta, oito fatias",
+     "x": 56,
+     "y": 800,
+     "w": 480,
+     "h": 36,
+     "fonte": "Nunito",
+     "max": 27,
+     "min": 11,
+     "cor": "tinta",
+     "entrelinha": 1.12,
+     "vertical": "topo",
+     "alinhar": "esquerda",
+     "peso": 600
+    },
+    {
+     "tipo": "lista",
+     "nome": "Pizzas",
+     "x": 56,
+     "y": 856,
+     "w": 500,
+     "h": 480,
+     "fonte": "Chewy",
+     "peso": 500,
+     "max": 44,
+     "min": 24,
+     "cor": "coral",
+     "itens": [
+      {
+       "nome": "Areia",
+       "preco": "R$ 52",
+       "descricao": "molho, parmesão e muçarela"
+      },
+      {
+       "nome": "Quebra-mar",
+       "preco": "R$ 64",
+       "descricao": "muçarela, calabresa e cebola"
+      },
+      {
+       "nome": "Praieira",
+       "preco": "R$ 68",
+       "descricao": "abacaxi, pimenta e bacon"
+      },
+      {
+       "nome": "Verão",
+       "preco": "R$ 66",
+       "descricao": "azeitona, cogumelo, tomate e pimentão"
+      },
+      {
+       "nome": "Maré alta",
+       "preco": "R$ 74",
+       "descricao": "presunto, bacon, linguiça e queijo"
+      }
+     ],
+     "fonteDescricao": "Nunito",
+     "corDescricao": "tinta",
+     "corPreco": "tinta"
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Fatia de pizza",
+     "x": 566,
+     "y": 680,
+     "w": 130,
+     "h": 150,
+     "vb": "0 0 130 150",
+     "svg": "<g fill='none' stroke='{tinta}' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 30C46 4 92 6 122 34L58 142zM18 42c30-18 66-16 94 4'/><circle cx='52' cy='62' r='9'/><circle cx='80' cy='70' r='9'/><circle cx='60' cy='98' r='8'/></g>",
+     "giro": 12
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Coqueiro",
+     "x": 570,
+     "y": 900,
+     "w": 130,
+     "h": 220,
+     "vb": "0 0 130 220",
+     "svg": "<g fill='none' stroke='{tinta}' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M58 212c10-50 10-90 2-138M72 212c10-50 8-92-2-138M64 74C40 46 18 52 6 74c22-10 40-8 58 0zM64 74C54 40 76 18 104 22 84 34 72 50 64 74zM66 74c30-14 52-2 58 24-18-18-36-22-58-24zM62 74C44 84 34 100 36 122c6-20 14-34 26-48zM40 212h54'/></g>"
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Onda",
+     "x": 470,
+     "y": 1330,
+     "w": 240,
+     "h": 120,
+     "vb": "0 0 240 120",
+     "svg": "<g fill='none' stroke='{tinta}' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 110C30 40 90 4 150 20c34 10 48 44 26 62-16 12-38 0-34-18 2-10 14-14 22-8M4 110h230M60 110c4-28 24-50 52-58M100 110c2-14 10-26 20-34'/></g>"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Aviso",
+     "texto": "Massa fermentada por 48 horas, todo dia.",
+     "x": 56,
+     "y": 1372,
+     "w": 400,
+     "h": 80,
+     "fonte": "Nunito",
+     "max": 27,
+     "min": 11,
+     "cor": "coral",
+     "entrelinha": 1.25,
+     "vertical": "topo",
+     "alinhar": "esquerda",
+     "peso": 800
+    },
+    {
+     "tipo": "texto",
+     "nome": "Seção",
+     "texto": "Bebidas",
+     "x": 764,
+     "y": 60,
+     "w": 280,
+     "h": 80,
+     "fonte": "Rye",
+     "max": 62,
+     "min": 25,
+     "cor": "claro",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "esquerda",
+     "peso": 400
+    },
+    {
+     "tipo": "texto",
+     "nome": "Frase",
+     "texto": "para matar a sede",
+     "x": 764,
+     "y": 140,
+     "w": 280,
+     "h": 34,
+     "fonte": "Nunito",
+     "max": 26,
+     "min": 10,
+     "cor": "claro",
+     "entrelinha": 1.12,
+     "vertical": "topo",
+     "alinhar": "esquerda",
+     "peso": 600
+    },
+    {
+     "tipo": "lista",
+     "nome": "Sem álcool",
+     "x": 764,
+     "y": 200,
+     "w": 280,
+     "h": 300,
+     "fonte": "Chewy",
+     "peso": 500,
+     "max": 36,
+     "min": 20,
+     "cor": "claro",
+     "itens": [
+      {
+       "nome": "Água",
+       "preco": "R$ 6",
+       "descricao": ""
+      },
+      {
+       "nome": "Refrigerante",
+       "preco": "R$ 8",
+       "descricao": ""
+      },
+      {
+       "nome": "Chá gelado",
+       "preco": "R$ 10",
+       "descricao": ""
+      },
+      {
+       "nome": "Suco natural",
+       "preco": "R$ 12",
+       "descricao": ""
+      }
+     ],
+     "corPreco": "claro"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Seção",
+     "texto": "Chopes",
+     "x": 764,
+     "y": 530,
+     "w": 280,
+     "h": 56,
+     "fonte": "Chewy",
+     "max": 52,
+     "min": 21,
+     "cor": "papel",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "esquerda",
+     "peso": 400
+    },
+    {
+     "tipo": "lista",
+     "nome": "Chopes",
+     "x": 764,
+     "y": 600,
+     "w": 280,
+     "h": 340,
+     "fonte": "Oswald",
+     "peso": 500,
+     "max": 36,
+     "min": 20,
+     "cor": "claro",
+     "itens": [
+      {
+       "nome": "Pilsen",
+       "preco": "R$ 12",
+       "descricao": "300 ml"
+      },
+      {
+       "nome": "IPA",
+       "preco": "R$ 16",
+       "descricao": "300 ml"
+      },
+      {
+       "nome": "Trigo",
+       "preco": "R$ 15",
+       "descricao": "300 ml"
+      }
+     ],
+     "fonteDescricao": "Nunito",
+     "corDescricao": "claro",
+     "corPreco": "claro"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Seção",
+     "texto": "Vinhos",
+     "x": 764,
+     "y": 960,
+     "w": 280,
+     "h": 56,
+     "fonte": "Chewy",
+     "max": 52,
+     "min": 21,
+     "cor": "papel",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "esquerda",
+     "peso": 400
+    },
+    {
+     "tipo": "lista",
+     "nome": "Vinhos",
+     "x": 764,
+     "y": 1030,
+     "w": 280,
+     "h": 340,
+     "fonte": "Oswald",
+     "peso": 500,
+     "max": 36,
+     "min": 20,
+     "cor": "claro",
+     "itens": [
+      {
+       "nome": "Branco",
+       "preco": "R$ 24",
+       "descricao": "taça"
+      },
+      {
+       "nome": "Rosé",
+       "preco": "R$ 26",
+       "descricao": "taça"
+      },
+      {
+       "nome": "Tinto",
+       "preco": "R$ 28",
+       "descricao": "taça"
+      }
+     ],
+     "fonteDescricao": "Nunito",
+     "corDescricao": "claro",
+     "corPreco": "claro"
+    }
+   ]
+  }
+ }
+}

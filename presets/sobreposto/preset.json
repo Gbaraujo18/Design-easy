@@ -1,0 +1,21 @@
+{
+  "nome": "Sobreposto",
+  "titulo": "Liga pra gente",
+  "foto": "fotos/telefone.webp",
+  "formatos": {
+    "post": {
+      "nome": "Post", "largura": 1080, "altura": 1350, "fundo": "#ffc2d4",
+      "camadas": [
+        {"tipo": "titulo", "x": 50, "y": 70, "w": 980, "h": 600, "fonte": "Archivo Black", "max": 380, "min": 70, "cor": "#d6122f", "alinhar": "esquerda", "vertical": "topo", "entrelinha": 0.92, "caixa": "alta"},
+        {"tipo": "foto", "x": 50, "y": 400, "w": 980, "h": 860, "encaixe": "conter", "pedeRecorte": true}
+      ]
+    },
+    "story": {
+      "nome": "Story", "largura": 1080, "altura": 1920, "fundo": "#ffc2d4",
+      "camadas": [
+        {"tipo": "titulo", "x": 50, "y": 260, "w": 980, "h": 640, "fonte": "Archivo Black", "max": 400, "min": 70, "cor": "#d6122f", "alinhar": "esquerda", "vertical": "topo", "entrelinha": 0.92, "caixa": "alta"},
+        {"tipo": "foto", "x": 40, "y": 610, "w": 1000, "h": 900, "encaixe": "conter", "pedeRecorte": true}
+      ]
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+ "livre": true,
+ "nome": "Chope e espeto",
+ "foto": "fotos/barista.jpg",
+ "cores": [
+  {
+   "id": "fundo",
+   "nome": "Fundo",
+   "cor": "#f0a01c"
+  },
+  {
+   "id": "fogo",
+   "nome": "Texto forte",
+   "cor": "#5a1408"
+  },
+  {
+   "id": "claro",
+   "nome": "Claro",
+   "cor": "#fff4e2"
+  }
+ ],
+ "formatos": {
+  "unico": {
+   "nome": "Peça",
+   "largura": 1080,
+   "altura": 1350,
+   "fundo": "fundo",
+   "camadas": [
+    {
+     "tipo": "forma",
+     "x": 0,
+     "y": 860,
+     "w": 1080,
+     "h": 490,
+     "cor": "fogo"
+    },
+    {
+     "tipo": "foto",
+     "src": "fotos/espeto-porcao.jpg",
+     "x": 70,
+     "y": 640,
+     "w": 620,
+     "h": 560,
+     "raio": 40
+    },
+    {
+     "tipo": "foto",
+     "src": "fotos/chope.webp",
+     "x": 560,
+     "y": 420,
+     "w": 500,
+     "h": 760,
+     "encaixe": "conter"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Título",
+     "texto": "Chama os amigos",
+     "x": 70,
+     "y": 80,
+     "w": 940,
+     "h": 330,
+     "fonte": "Anton",
+     "max": 230,
+     "min": 92,
+     "cor": "fogo",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "esquerda",
+     "peso": 400,
+     "caixa": "alta"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Subtítulo",
+     "texto": "Espeto na grelha e caneca cheia",
+     "x": 70,
+     "y": 440,
+     "w": 500,
+     "h": 160,
+     "fonte": "Nunito",
+     "max": 50,
+     "min": 20,
+     "cor": "fogo",
+     "entrelinha": 1.15,
+     "vertical": "topo",
+     "alinhar": "esquerda",
+     "peso": 800
+    },
+    {
+     "tipo": "texto",
+     "nome": "Botão",
+     "texto": "Reserve a mesa",
+     "x": 70,
+     "y": 1236,
+     "w": 600,
+     "h": 70,
+     "fonte": "Archivo Black",
+     "max": 46,
+     "min": 18,
+     "cor": "claro",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "esquerda",
+     "peso": 400
+    }
+   ]
+  }
+ }
+}

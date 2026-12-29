@@ -1,0 +1,245 @@
+{
+ "livre": true,
+ "nome": "Show de rock",
+ "foto": "fotos/barista.jpg",
+ "cores": [
+  {
+   "id": "fundo",
+   "nome": "Fundo",
+   "cor": "#0e0d0f"
+  },
+  {
+   "id": "claro",
+   "nome": "Texto",
+   "cor": "#f4f0ea"
+  },
+  {
+   "id": "sangue",
+   "nome": "Destaque",
+   "cor": "#d9141f"
+  }
+ ],
+ "formatos": {
+  "unico": {
+   "nome": "Peça",
+   "largura": 1080,
+   "altura": 1350,
+   "fundo": "fundo",
+   "camadas": [
+    {
+     "tipo": "foto",
+     "src": "fotos/show.jpg",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 980
+    },
+    {
+     "tipo": "degrade",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 480,
+     "de": [
+      0,
+      0
+     ],
+     "ate": [
+      0,
+      480
+     ],
+     "cores": [
+      [
+       0,
+       "fundo/85"
+      ],
+      [
+       1,
+       "fundo/0"
+      ]
+     ]
+    },
+    {
+     "tipo": "degrade",
+     "x": 0,
+     "y": 640,
+     "w": 1080,
+     "h": 340,
+     "de": [
+      0,
+      640
+     ],
+     "ate": [
+      0,
+      980
+     ],
+     "cores": [
+      [
+       0,
+       "fundo/0"
+      ],
+      [
+       1,
+       "fundo"
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "nome": "Casa",
+     "texto": "Nome da casa apresenta",
+     "x": 60,
+     "y": 54,
+     "w": 960,
+     "h": 50,
+     "fonte": "Oswald",
+     "max": 40,
+     "min": 16,
+     "cor": "claro",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400
+    },
+    {
+     "tipo": "texto",
+     "nome": "Atração",
+     "texto": "Nome da banda",
+     "x": 50,
+     "y": 120,
+     "w": 980,
+     "h": 360,
+     "fonte": "Anton",
+     "max": 310,
+     "min": 124,
+     "cor": "claro",
+     "entrelinha": 1.14,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400,
+     "caixa": "alta"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Turnê",
+     "texto": "Turnê de verão",
+     "x": 240,
+     "y": 820,
+     "w": 600,
+     "h": 56,
+     "fonte": "Bebas Neue",
+     "max": 60,
+     "min": 24,
+     "cor": "claro",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400
+    },
+    {
+     "tipo": "forma",
+     "x": 330,
+     "y": 890,
+     "w": 420,
+     "h": 190,
+     "cor": "sangue"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Data",
+     "texto": "05/07",
+     "x": 350,
+     "y": 905,
+     "w": 380,
+     "h": 160,
+     "fonte": "Anton",
+     "max": 160,
+     "min": 64,
+     "cor": "claro",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400
+    },
+    {
+     "tipo": "texto",
+     "nome": "Dia",
+     "texto": "Sábado",
+     "x": 70,
+     "y": 950,
+     "w": 230,
+     "h": 60,
+     "fonte": "Archivo Black",
+     "max": 44,
+     "min": 18,
+     "cor": "claro",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400
+    },
+    {
+     "tipo": "texto",
+     "nome": "Horário",
+     "texto": "Abertura\n21h",
+     "x": 780,
+     "y": 930,
+     "w": 230,
+     "h": 100,
+     "fonte": "Archivo Black",
+     "max": 38,
+     "min": 15,
+     "cor": "claro",
+     "entrelinha": 1.25,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400
+    },
+    {
+     "tipo": "desenho",
+     "nome": "Papel rasgado",
+     "x": 0,
+     "y": 1100,
+     "w": 1080,
+     "h": 250,
+     "vb": "0 0 1080 250",
+     "svg": "<polygon points='0,30 17,28 30,33 55,28 67,28 77,39 104,39 138,34 155,50 182,45 200,39 213,42 229,33 259,39 277,36 292,37 311,37 323,34 354,32 380,23 395,21 420,18 432,26 451,6 470,22 502,10 536,15 552,12 575,8 598,13 613,7 632,9 643,4 654,17 684,15 710,27 740,29 772,29 786,27 798,36 814,39 832,32 853,43 886,51 906,51 922,44 935,35 967,41 985,51 1014,38 1027,40 1042,38 1066,26 1077,35 1080,22 1080,250 0,250' fill='{claro}'/><polygon points='0,50 17,55 30,59 55,49 67,44 77,60 104,59 138,55 155,68 182,73 200,65 213,64 229,58 259,65 277,53 292,57 311,62 323,53 354,55 380,43 395,39 420,38 432,48 451,31 470,40 502,31 536,40 552,28 575,29 598,29 613,30 632,27 643,25 654,45 684,43 710,48 740,49 772,54 786,44 798,59 814,58 832,54 853,62 886,68 906,67 922,60 935,51 967,68 985,69 1014,63 1027,66 1042,56 1066,51 1077,51 1080,46 1080,250 0,250' fill='{fundo}'/>"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Endereço",
+     "texto": "Rua Exemplo, 100\nCentro",
+     "x": 70,
+     "y": 1190,
+     "w": 470,
+     "h": 110,
+     "fonte": "Oswald",
+     "max": 42,
+     "min": 17,
+     "cor": "claro",
+     "entrelinha": 1.3,
+     "vertical": "topo",
+     "alinhar": "esquerda",
+     "peso": 400
+    },
+    {
+     "tipo": "texto",
+     "nome": "Contato",
+     "texto": "Ingressos\n(00) 00000-0000",
+     "x": 560,
+     "y": 1190,
+     "w": 450,
+     "h": 110,
+     "fonte": "Oswald",
+     "max": 42,
+     "min": 17,
+     "cor": "claro",
+     "entrelinha": 1.3,
+     "vertical": "topo",
+     "alinhar": "direita",
+     "peso": 400
+    }
+   ]
+  }
+ }
+}

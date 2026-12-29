@@ -1,0 +1,167 @@
+{
+ "livre": true,
+ "nome": "Dia de jogo",
+ "foto": "fotos/barista.jpg",
+ "cores": [
+  {
+   "id": "fundo",
+   "nome": "Sombra",
+   "cor": "#06231a"
+  },
+  {
+   "id": "claro",
+   "nome": "Texto",
+   "cor": "#ffffff"
+  },
+  {
+   "id": "neon",
+   "nome": "Destaque",
+   "cor": "#c9f25a"
+  }
+ ],
+ "formatos": {
+  "unico": {
+   "nome": "Peça",
+   "largura": 1080,
+   "altura": 1350,
+   "fundo": "fundo",
+   "camadas": [
+    {
+     "tipo": "foto",
+     "src": "fotos/futebol.jpg",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1350,
+     "zoom": 1.12,
+     "dy": 0.06
+    },
+    {
+     "tipo": "degrade",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 480,
+     "de": [
+      0,
+      0
+     ],
+     "ate": [
+      0,
+      480
+     ],
+     "cores": [
+      [
+       0,
+       "fundo/85"
+      ],
+      [
+       1,
+       "fundo/0"
+      ]
+     ]
+    },
+    {
+     "tipo": "degrade",
+     "x": 0,
+     "y": 820,
+     "w": 1080,
+     "h": 530,
+     "de": [
+      0,
+      820
+     ],
+     "ate": [
+      0,
+      1350
+     ],
+     "cores": [
+      [
+       0,
+       "fundo/0"
+      ],
+      [
+       1,
+       "fundo"
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "nome": "Título",
+     "texto": "Dia de jogo",
+     "x": 50,
+     "y": 60,
+     "w": 980,
+     "h": 240,
+     "fonte": "Anton",
+     "max": 330,
+     "min": 132,
+     "cor": "claro",
+     "entrelinha": 1.12,
+     "vertical": "topo",
+     "alinhar": "centro",
+     "peso": 400,
+     "caixa": "alta"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Times",
+     "texto": "Time da casa x Visitante",
+     "x": 60,
+     "y": 1040,
+     "w": 960,
+     "h": 100,
+     "fonte": "Bebas Neue",
+     "max": 100,
+     "min": 40,
+     "cor": "neon",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400
+    },
+    {
+     "tipo": "texto",
+     "nome": "Horário",
+     "texto": "Domingo, 16h, campo municipal",
+     "x": 60,
+     "y": 1150,
+     "w": 960,
+     "h": 60,
+     "fonte": "Nunito",
+     "max": 44,
+     "min": 18,
+     "cor": "claro",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 700
+    },
+    {
+     "tipo": "texto",
+     "nome": "Botão",
+     "texto": "Vem torcer",
+     "x": 340,
+     "y": 1223,
+     "w": 400,
+     "h": 90,
+     "fonte": "Archivo Black",
+     "max": 40,
+     "min": 16,
+     "cor": "fundo",
+     "entrelinha": 1.12,
+     "vertical": "meio",
+     "alinhar": "centro",
+     "peso": 400,
+     "marca": {
+      "cor": "neon",
+      "x": 36,
+      "y": 20,
+      "raio": 0
+     }
+    }
+   ]
+  }
+ }
+}

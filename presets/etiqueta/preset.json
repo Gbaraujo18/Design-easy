@@ -1,0 +1,21 @@
+{
+  "nome": "Etiqueta",
+  "titulo": "Tudo o que levar na mala de mão",
+  "foto": "fotos/viagem.jpg",
+  "formatos": {
+    "post": {
+      "nome": "Post", "largura": 1080, "altura": 1350, "fundo": "#dfe4ea",
+      "camadas": [
+        {"tipo": "foto", "x": 0, "y": 0, "w": 1080, "h": 1350},
+        {"tipo": "titulo", "x": 64, "y": 700, "w": 900, "h": 586, "fonte": "Schibsted Grotesk", "max": 118, "min": 44, "cor": "#14213d", "alinhar": "esquerda", "vertical": "base", "entrelinha": 1.2, "peso": 800, "marca": {"cor": "#ffffff", "x": 26, "y": 24, "raio": 14}}
+      ]
+    },
+    "story": {
+      "nome": "Story", "largura": 1080, "altura": 1920, "fundo": "#dfe4ea",
+      "camadas": [
+        {"tipo": "foto", "x": 0, "y": 0, "w": 1080, "h": 1920},
+        {"tipo": "titulo", "x": 64, "y": 960, "w": 900, "h": 600, "fonte": "Schibsted Grotesk", "max": 118, "min": 44, "cor": "#14213d", "alinhar": "esquerda", "vertical": "base", "entrelinha": 1.2, "peso": 800, "marca": {"cor": "#ffffff", "x": 26, "y": 24, "raio": 14}}
+      ]
+    }
+  }
+}
