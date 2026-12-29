@@ -54,7 +54,7 @@
       <div class="paleta" id="paleta-cores"></div>
     </section>
     <section class="painel" data-painel="cores" aria-label="Pedir mudança" id="pedir" hidden>
-      <h2><label for="pedido-mudanca">Pedir uma mudança ao Claude</label></h2>
+      <h2><label for="pedido-mudanca">Pedir uma mudança</label></h2>
       <textarea id="pedido-mudanca" rows="2" maxlength="600" placeholder="Troque as abóboras por morcegos e deixe o fundo roxo"></textarea>
       <button class="botao" id="mudar">Aplicar mudança</button>
     </section>
@@ -78,7 +78,7 @@
     <section class="painel" data-painel="cores" aria-label="Este modelo" id="este-modelo" hidden>
       <h2>Este modelo</h2>
       <div class="linha"><button class="botao" id="exportar">Baixar modelo</button><button class="botao" id="apagar-modelo">Apagar modelo</button></div>
-      <p class="ajuda">Baixe o modelo para publicar na versão do GitHub.</p>
+      <p class="ajuda">Baixe para guardar uma cópia ou publicar como modelo da ferramenta.</p>
     </section>
   </div>
 
@@ -143,8 +143,24 @@
   <label class="campo" for="formato-novo">Tamanho</label>
   <select id="formato-novo"><option value="igual">Igual à referência</option><option value="post">Post (1080 x 1350)</option><option value="story">Story (1080 x 1920)</option></select>
   <label class="marcar"><input type="checkbox" id="usar-textos"> Aproveitar os textos que estão na imagem</label>
+  <fieldset class="caminhos" id="caminhos" hidden>
+    <legend>Como criar</legend>
+    <label><input type="radio" name="caminho" value="copiar"><span><b>Com a IA que você já usa, de graça</b>Você copia um pedido pronto, cola no ChatGPT, Gemini ou Claude e traz a resposta.</span></label>
+    <label><input type="radio" name="caminho" value="chave"><span><b>Direto aqui, com uma chave da API do Claude</b>Mais rápido. O uso é cobrado na conta dona da chave.</span></label>
+    <div id="caixa-chave" hidden><label class="campo" for="chave">Chave da API</label><input type="password" id="chave" autocomplete="off" spellcheck="false" placeholder="sk-ant-..."><label class="marcar"><input type="checkbox" id="lembrar-chave"> Lembrar neste navegador</label><p class="ajuda">A chave vai só para a Anthropic. Não marque em computador compartilhado.</p></div>
+  </fieldset>
   <p class="aviso" id="erro-criar" role="alert" hidden></p>
   <div class="linha"><button class="botao" id="cancelar-criar">Voltar</button><button class="principal" id="gerar">Criar modelo</button></div>
+</dialog>
+<dialog id="janela-copiar" aria-labelledby="t-copiar" class="larga">
+  <h2 id="t-copiar">Peça para a sua IA</h2>
+  <ol class="passos">
+    <li><b>Copie o pedido</b><button class="botao forte" id="copiar-pedido">Copiar pedido</button><textarea id="texto-pedido" rows="3" readonly hidden aria-label="Pedido para copiar"></textarea></li>
+    <li><b>Cole em um chat de IA e envie</b><span id="passo-imagem">Anexe junto a mesma imagem de referência.</span><span class="chats"><a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a><a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a><a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a></span></li>
+    <li><label for="resposta-ia"><b>Cole a resposta aqui</b></label><span>Se a IA parar no meio, escreva "continue" e cole as duas partes, uma depois da outra.</span><textarea id="resposta-ia" rows="4" spellcheck="false"></textarea></li>
+  </ol>
+  <p class="aviso" id="erro-copiar" role="alert" hidden></p>
+  <div class="linha"><button class="botao" id="cancelar-copia">Cancelar</button><button class="principal" id="montar">Montar modelo</button></div>
 </dialog>
 <dialog id="janela-tema" aria-labelledby="t-tema">
   <h2 id="t-tema">Tema da interface</h2>

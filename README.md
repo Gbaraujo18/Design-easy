@@ -9,8 +9,8 @@ Funciona em qualquer navegador atual, no computador e no celular. Não tem login
 1. Descompacte o ZIP. O GitHub não abre ZIP sozinho.
 2. No GitHub, crie um repositório novo (**New repository**), deixe como **Public** e confirme.
 3. Na página do repositório, clique em **uploading an existing file**.
-4. O GitHub aceita até 100 arquivos por vez, então envie em duas partes. Abra a pasta descompactada, selecione **só as pastas `fotos` e `fontes`**, arraste para a página e clique em **Commit changes**.
-5. Clique em **Add file > Upload files**, arraste **todo o resto** e clique em **Commit changes** de novo. O `index.html` precisa ficar na raiz do repositório. São cerca de 65 MB no total.
+4. Envie em partes, porque o site do GitHub falha com envios grandes. Abra a pasta descompactada, arraste **tudo menos a pasta `vendor`, a `fotos` e a `fontes`** e clique em **Commit changes**. O `index.html` precisa ficar na raiz do repositório.
+5. Repita com **Add file > Upload files**: primeiro as pastas `fotos` e `fontes`; depois a `vendor`. Se a `vendor` falhar, entre nela no GitHub (depois do primeiro arquivo enviado) e mande três ou quatro arquivos por vez.
 6. Vá em **Settings > Pages**. Em **Branch**, escolha `main` e `/ (root)` e clique em **Save**.
 7. Em um ou dois minutos o endereço aparece nessa mesma tela: `https://seu-usuario.github.io/nome-do-repositorio/`.
 
@@ -20,11 +20,18 @@ Abrir o `index.html` com dois cliques não funciona: o navegador bloqueia os arq
 
 Cada preset é uma pasta em `presets/` com um arquivo `preset.json`. Há dois tipos: os simples, em que a pessoa muda só o título e a foto, e os livres, em que ela edita todos os textos, listas, cores e desenhos. O arquivo `presets/index.json` define o nome da ferramenta, quais presets aparecem e em que ordem.
 
-### Trazer um modelo criado no Claude
+### Criar com uma referência
 
-A criação a partir de uma referência só existe na versão aberta dentro do Claude, porque usa a conta do Claude de quem está criando. Na versão do GitHub, o público edita os modelos prontos. Para levar um modelo de lá para cá:
+O botão **Criar com uma referência** funciona para qualquer visitante, de duas formas:
 
-1. No Claude, abra o modelo e clique em **Baixar modelo**. O arquivo se chama `preset.json`.
+- **Com a IA que a pessoa já usa:** a ferramenta monta o pedido, a pessoa cola no ChatGPT, Gemini ou Claude junto com a imagem, e traz a resposta de volta. Sem custo para você.
+- **Com uma chave da API do Claude:** a criação acontece direto na página. Cada pessoa digita a própria chave, e o uso é cobrado na conta dona dela.
+
+**Nunca coloque uma chave dentro dos arquivos do repositório.** Ele é público: qualquer um poderia copiar a chave e gastar na sua conta.
+
+Os modelos criados ficam salvos no navegador da pessoa. Para publicar um deles para todo mundo:
+
+1. Abra o modelo e clique em **Baixar modelo**. O arquivo se chama `preset.json`.
 2. Crie uma pasta em `presets/`, com nome em minúsculas e sem acento, e coloque o arquivo dentro.
 3. Acrescente o nome da pasta em `presets/index.json`, dentro de uma categoria.
 

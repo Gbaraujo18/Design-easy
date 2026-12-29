@@ -1,7 +1,8 @@
-// Janela "Criar um modelo", pedidos de mudança e salvamento (só dentro do Claude).
+// Janela "Criar um modelo", pedidos de mudança e salvamento.
 import { $, recado, salvar, reduzir, pedirFoto, receber } from './util.js';
 import { normalizar, prepararLivre, serializar } from './livre.js';
 import * as gerador from './gerador.js';
+import * as ia from './ia.js';
 import * as editor from './editor.js';
 
 let app, db = null, referencia = null, miniRef = '', controle = null;
@@ -18,8 +19,16 @@ export function guardar(p) {
     g.gravando = false; if (g.deNovo) { g.deNovo = false; guardar(p); }
   }, 1200);
 }
+// Fora do Claude, os modelos ficam guardados no navegador da pessoa.
+const LOCAL = 'molde-modelos', lerLocal = () => { try { return JSON.parse(localStorage.getItem(LOCAL)) || {}; } catch { return {}; } };
+const escrever = o => { try { localStorage.setItem(LOCAL, JSON.stringify(o)); } catch { throw { code: 'quota_exceeded' }; } };
+const noNavegador = {
+  doc: c => ({ async set(d) { const o = lerLocal(); o[c.split('/')[1]] = d; escrever(o); }, async delete() { const o = lerLocal(); delete o[c.split('/')[1]]; escrever(o); } }),
+  collection: () => ({ get: async () => ({ docs: Object.entries(lerLocal()).map(([id, d]) => ({ id, data: () => d })) }) }),
+};
 async function carregar() {
-  try { db = await window.claude?.use?.('db') ?? null; } catch { db = null; }
+  if (!window.claude?.use) db = noNavegador;
+  else try { db = await window.claude?.use?.('db') ?? null; } catch { db = null; }
   if (!db) return;
   try {
     const s = await db.collection('modelos').get();
@@ -41,9 +50,10 @@ function usarReferencia(img) {
 async function gerar() {
   const pedido = $('#pedido').value.trim(), erro = $('#erro-criar');
   if (!referencia && pedido.length < 8) { erro.textContent = 'Envie uma referência ou descreva o modelo que você quer.'; erro.hidden = false; return; }
-  $('#janela-criar').close(); controle = new AbortController();
+  const falta = ia.confirmarEscolha(); if (falta) { erro.textContent = falta; erro.hidden = false; return; }
+  erro.hidden = true; $('#janela-criar').close(); controle = new AbortController();
   const antes = app.atual(); let desenhando = false;
-  esperando(referencia ? 'Analisando a referência. Isso leva de 1 a 3 minutos.' : 'Planejando o modelo. Isso leva de 1 a 3 minutos.');
+  esperando(ia.usaCopia() ? 'Esperando a resposta da IA' : referencia ? 'Analisando a referência. Isso leva de 1 a 3 minutos.' : 'Planejando o modelo. Isso leva de 1 a 3 minutos.');
   try {
     const { p, parcial } = await gerador.criar({ imagem: referencia, pedido, formato: $('#formato-novo').value, usarTextos: $('#usar-textos').checked, sinal: controle.signal,
       aoAvancar(p) { if (!controle || controle.signal.aborted) return; const n = p.formatos.unico.camadas.length; if (!desenhando && app.atual() !== antes) return; desenhando = true; if (app.atual() === p || app.atual() === antes) app.mostrar(p); esperando(`Desenhando ${p.nome}: ${n} ${n === 1 ? 'elemento' : 'elementos'}`); } });
@@ -60,7 +70,7 @@ async function gerar() {
 }
 async function mudar() {
   const pedido = $('#pedido-mudanca').value.trim(), p = app.atual(); if (pedido.length < 3) return recado('Escreva o que você quer mudar.');
-  controle = new AbortController(); esperando('Aplicando a mudança. Pode levar um minuto ou dois.');
+  controle = new AbortController(); esperando(ia.usaCopia() ? 'Esperando a resposta da IA' : 'Aplicando a mudança. Pode levar um minuto ou dois.');
   const foto = serializar(p);
   try {
     const n = await gerador.mudar(p, pedido, controle.signal, q => esperando(`Aplicando a mudança: ${q} de cerca de ${foto.formatos.unico.camadas.length} elementos`));
@@ -72,7 +82,7 @@ async function mudar() {
 
 export async function iniciarGeracao(o) {
   app = o;
-  $('#novo-modelo').onclick = () => { $('#ref').hidden = !gerador.aceitaImagem(); $('#janela-criar').showModal(); };
+  $('#novo-modelo').onclick = () => { $('#ref').hidden = !ia.aceitaImagem(); ia.prepararEscolha(); $('#janela-criar').showModal(); };
   $('#cancelar-criar').onclick = () => $('#janela-criar').close();
   $('#ref').onclick = () => pedirFoto(usarReferencia);
   addEventListener('referencia', v => receber(v.detail, usarReferencia));
@@ -84,6 +94,5 @@ export async function iniciarGeracao(o) {
     if (certeza !== p) { certeza = p; b.textContent = 'Apagar mesmo?'; setTimeout(() => { certeza = 0; b.textContent = 'Apagar modelo'; }, 4000); return; }
     clearTimeout(gravacoes.get(p.id)?.tempo); try { await db?.doc('modelos/' + p.id).delete(); app.retirar(p); recado('Modelo apagado.'); } catch (e) { console.warn(e); recado('Não consegui apagar. Tente de novo.'); }
   };
-  if (!window.claude?.use) return;
-  carregar(); app.pronto(await gerador.pronto);
+  carregar(); await ia.pronto; app.pronto();
 }

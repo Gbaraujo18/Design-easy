@@ -92,7 +92,7 @@ input[type=range]:disabled{opacity:.35}
 #elemento .linha .botao{padding-inline:.3rem}
 .campo{display:block;font-weight:650;font-size:.95rem;margin:.9rem 0 .35rem}
 #elemento .campo{margin:0 0 -.4rem}
-select,input[type=text]{width:100%;min-height:44px;border:1.5px solid var(--suave);border-radius:4px;background:var(--campo);padding:.5rem .6rem;font-size:1rem}
+select,input[type=text],input[type=password]{width:100%;min-height:44px;border:1.5px solid var(--suave);border-radius:4px;background:var(--campo);padding:.5rem .6rem;font-size:1rem}
 .item{display:grid;grid-template-columns:minmax(0,1fr) 5.4rem;gap:.35rem;padding-bottom:.7rem;border-bottom:1px solid var(--borda)}
 .item .desc{grid-column:1}
 .item button{border:0;background:none;text-decoration:underline;font-size:.92rem;min-height:44px}
@@ -106,7 +106,7 @@ dialog.larga{width:min(34rem,calc(100vw - 1.5rem));max-height:calc(100dvh - 1.5r
 dialog.larga h2{margin-bottom:.8rem}
 .referencia{display:grid;place-items:center;width:100%;min-height:8.5rem;padding:.8rem;border:2px dashed var(--suave);border-radius:4px;background:var(--nevoa);font-weight:700;font-size:1.1rem}
 .referencia small{display:block;font-size:.95rem;font-weight:400;color:var(--suave)}
-.referencia img{max-width:100%;max-height:32vh}
+.referencia img{max-width:100%;max-height:18vh}
 dialog.larga .linha{margin-top:1rem}
 
 .categorias{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.4rem}
@@ -202,7 +202,7 @@ dialog form .botao{width:100%;border-color:transparent}
 [data-tema]:not([data-tema=tapete]) .tapete{background:none}
 [data-tema]:not([data-tema=tapete]) :is(.topo,.modelos,.controles){-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);border:1px solid var(--borda)}
 [data-tema]:not([data-tema=tapete]) :is(.modelos,.controles){background:var(--papel)}
-[data-tema]:not([data-tema=tapete]) :is(.principal,.botao,.opcao,textarea,select,input[type=text],.formatos,.formatos button,.elementos button,.aviso,.recado,.dica,.referencia){border-radius:12px}
+[data-tema]:not([data-tema=tapete]) :is(.principal,.botao,.opcao,textarea,select,input[type=text],input[type=password],.formatos,.formatos button,.elementos button,.aviso,.recado,.dica,.referencia){border-radius:12px}
 [data-tema]:not([data-tema=tapete]) :is(dialog,.vazio,.progresso){border-radius:20px}
 [data-tema]:not([data-tema=tapete]) .topo .principal{border-radius:99px}
 [data-tema]:not([data-tema=tapete]) .dica{padding:.3rem .9rem}
@@ -224,3 +224,17 @@ dialog form .botao{width:100%;border-color:transparent}
 .temas button[aria-pressed=true] span{outline:3px solid var(--estilete);outline-offset:3px}
 #janela-tema{width:min(44rem,calc(100vw - 1.5rem));max-height:calc(100dvh - 1.5rem);overflow-y:auto}
 @media (max-width:860px){.botao-tema b{display:none}.temas{grid-template-columns:1fr 1fr}.modos button{font-size:.92rem;white-space:nowrap}.tapete{gap:.4rem;padding:.5rem}.botao-tema{padding:.3rem}}
+
+.caminhos{border:0;padding:0;margin:.9rem 0 0;display:grid;gap:.5rem}
+.caminhos legend{font-weight:650;font-size:.95rem;padding:0;margin-bottom:.35rem}
+.caminhos>label{display:flex;gap:.7rem;align-items:flex-start;padding:.7rem .8rem;border:1.5px solid var(--borda);border-radius:10px;background:var(--campo);cursor:pointer;font-size:.95rem}
+.caminhos>label:has(:checked){border-color:var(--estilete);box-shadow:inset 0 0 0 1px var(--estilete)}
+.caminhos input[type=radio]{width:1.2rem;height:1.2rem;flex:none;margin:.1rem 0 0;accent-color:var(--tapete)}
+.caminhos b{display:block}
+.passos{margin:0;padding-left:1.4rem;display:grid;gap:1.1rem}
+.passos b{display:block;margin-bottom:.35rem}
+.passos li>span{display:block;color:var(--suave);font-size:.95rem;margin-bottom:.4rem}
+.passos textarea{font-size:1rem}
+.chats{display:flex!important;flex-wrap:wrap;gap:.5rem}
+.chats a{color:inherit;font-weight:650;border:1.5px solid var(--borda);border-radius:99px;padding:.5rem 1rem;text-decoration:none;background:var(--campo)}
+.chats a:hover{border-color:var(--tinta)}

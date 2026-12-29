@@ -77,7 +77,7 @@ function painelDoModelo(p) {
   const livre = !!p.livre, temFoto = Object.values(p.formatos).some(f => f.camadas.some(c => c.tipo === 'foto'));
   editor.abrir(livre ? p : null);
   $('#so-titulo').hidden = livre; for (const id of ['#elementos', '#paleta', '#aba-cores']) $(id).hidden = !livre;
-  $('#pedir').hidden = !(livre && comClaude); $('#este-modelo').hidden = !(livre && window.claude);
+  $('#pedir').hidden = !(livre && comIa); $('#este-modelo').hidden = !livre;
   $('#apagar-modelo').hidden = !!p.base;
   $('#nome-aba').textContent = livre ? 'Editar' : 'Título';
   for (const [n, some] of [['foto', livre || !temFoto], ['filtro', !temFoto]]) { $(`.controles [data-painel=${n}]`).hidden = some; $(`[data-ir=${n}]`).hidden = some; }
@@ -190,7 +190,7 @@ function incluir(p, noInicio = false) {
   if (velho && velho === e.preset) escolherPreset(p); else agendarMiniaturas();
 }
 function retirar(p) { const casa = p.botao.parentElement; p.botao.remove(); if (!casa.children.length) { casa.parentElement.remove(); montarCategorias(); } presets.delete(p.id); if (e.preset === p) escolherPreset(presets.values().next().value); }
-let comClaude = false;
+let comIa = false;
 
 async function iniciar() {
   const r = await fetch('presets/index.json'); if (!r.ok) throw new Error('presets/index.json');
@@ -230,7 +230,7 @@ async function iniciar() {
   iniciarGeracao({
     incluir, retirar, escolher: escolherPreset, atual: () => e.preset, existe: id => presets.has(id), exemplo: fotoExemplo,
     mostrar(p) { e.preset = p; e.formato = 'unico'; editor.abrir(null); montarFormatos(); atualizar(false); },
-    pronto(tem) { comClaude = tem; $('#novo-modelo').hidden = !tem; painelDoModelo(e.preset); },
+    pronto() { comIa = true; $('#novo-modelo').hidden = false; painelDoModelo(e.preset); },
   });
 
   // arrastar e colar foto
