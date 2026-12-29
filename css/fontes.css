@@ -1,0 +1,30 @@
+/* Fontes disponíveis para os presets. Para somar uma: coloque o .woff2 em /fontes e copie um bloco. */
+@font-face{font-family:"Schibsted Grotesk";src:url(../fontes/schibsted-grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Archivo";src:url(../fontes/archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(../fontes/fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Anton";src:url(../fontes/anton.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Serif Display";src:url(../fontes/dm-serif-display.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Archivo Black";src:url(../fontes/archivo-black.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Oswald";src:url(../fontes/oswald.woff2) format("woff2");font-weight:200 700;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url(../fontes/playfair-display.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Fredoka";src:url(../fontes/fredoka.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Nunito";src:url(../fontes/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+@font-face{font-family:"Abril Fatface";src:url(../fontes/abril-fatface.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Bebas Neue";src:url(../fontes/bebas-neue.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Bungee";src:url(../fontes/bungee.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Chewy";src:url(../fontes/chewy.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Caveat Brush";src:url(../fontes/caveat-brush.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Creepster";src:url(../fontes/creepster.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Eater";src:url(../fontes/eater.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Metal Mania";src:url(../fontes/metal-mania.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Nosifer";src:url(../fontes/nosifer.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Great Vibes";src:url(../fontes/great-vibes.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Lobster";src:url(../fontes/lobster.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Pacifico";src:url(../fontes/pacifico.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Monoton";src:url(../fontes/monoton.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Mountains of Christmas";src:url(../fontes/mountains-of-christmas.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Poiret One";src:url(../fontes/poiret-one.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Press Start 2P";src:url(../fontes/press-start-2p.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Rye";src:url(../fontes/rye.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Special Elite";src:url(../fontes/special-elite.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"UnifrakturCook";src:url(../fontes/unifrakturcook.woff2) format("woff2");font-weight:700;font-display:swap}
